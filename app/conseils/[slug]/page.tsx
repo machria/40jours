@@ -21,6 +21,13 @@ const CATEGORY_EMOJI: Record<string, string> = {
     'Sciences & Compréhension': '🔬',
 };
 
+function textOf(node: React.ReactNode): string {
+    if (typeof node === 'string' || typeof node === 'number') return String(node);
+    if (Array.isArray(node)) return node.map(textOf).join('');
+    if (node && typeof node === 'object' && 'props' in node) return textOf((node as React.ReactElement<{ children?: React.ReactNode }>).props.children);
+    return '';
+}
+
 export default async function ArticlePage({ params }: PageProps) {
     const { slug } = await params;
     const currentIndex = articles.findIndex((a) => a.slug === slug);
@@ -100,7 +107,13 @@ export default async function ArticlePage({ params }: PageProps) {
                             h1: ({ node, ...props }) => <h1 className="text-3xl font-bold mt-8 mb-4 text-primary" {...props} />,
                             h2: ({ node, ...props }) => <h2 className="text-2xl font-bold mt-10 mb-6 text-foreground border-b pb-2" {...props} />,
                             h3: ({ node, ...props }) => <h3 className="text-xl font-semibold mt-8 mb-4 text-foreground/90" {...props} />,
-                            p: ({ node, ...props }) => <p className="leading-8 text-lg text-muted-foreground mb-6" {...props} />,
+                            p: ({ node, ...props }) => {
+                                const text = textOf(props.children);
+                                const isArabic = /[\u0600-\u06FF]/.test(text) && !/[A-Za-z]/.test(text);
+                                return isArabic
+                                    ? <p dir="rtl" lang="ar" className="text-right not-italic text-2xl leading-[2.2rem] text-foreground mb-3" {...props} />
+                                    : <p className="leading-8 text-lg text-muted-foreground mb-6" {...props} />;
+                            },
                             ul: ({ node, ...props }) => <ul className="list-disc list-outside ml-6 mb-6 space-y-2 text-muted-foreground" {...props} />,
                             ol: ({ node, ...props }) => <ol className="list-decimal list-outside ml-6 mb-6 space-y-2 text-muted-foreground" {...props} />,
                             li: ({ node, ...props }) => <li className="leading-7 pl-2" {...props} />,

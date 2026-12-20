@@ -12900,5 +12900,284 @@ Commencez quand même. Si vous démarrez avec deux semaines de retard, vous fini
 - **Ouvrages :** Ibn Rajab al-Hanbali, *Lata'if al-Ma'arif* (chapitres sur Rajab et Sha'ban) ; Ibn Hajar al-'Asqalani, *Tabyin al-'Ajab bima warada fi fadl Rajab* ; Ibn al-Jawzi, *Al-Mawdu'at* ; an-Nawawi, *Al-Minhaj Sharh Sahih Muslim* ; Ibn Kathir, *Tafsir al-Qur'an al-'Azim* (9:36) ; al-Albani, *Silsilat al-Ahadith as-Sahiha* (n°1144).
 - **Pour aller plus loin :** [*Le Plan 40 Jours : architecture d'une transformation*](/conseils/plan-40-jours-transformation), [*Ibn Rajab : l'équilibre entre l'espoir et la crainte*](/conseils/ibn-rajab-espoir-crainte-rajaa-khawf).
 `
+    },
+    {
+        slug: 'salat-janaza-comment-accomplir-priere-funeraire',
+        title: "La Salat al-Janaza : comment accomplir la prière funéraire, étape par étape",
+        excerpt: "Quatre takbirs, aucune inclinaison, aucune prosternation : la prière funéraire est la plus courte des prières, et pourtant beaucoup n'osent pas se placer dans les rangs par peur de mal faire. Voici comment l'accomplir, avec les invocations, les conditions et les divergences entre les écoles.",
+        date: '2026-12-20',
+        author: 'Équipe 40 Jours',
+        readTime: '12 min',
+        category: "Vivre l'Islam & Productivité",
+        content: `
+# La Salat al-Janaza : comment accomplir la prière funéraire
+
+Quand l'annonce d'un décès tombe, beaucoup de musulmans se retrouvent devant le même embarras : on se rend à la mosquée ou au cimetière, on se place dans les rangs, et on regarde discrètement l'imam, sans bien savoir ce qu'il faut dire. La prière funéraire est pourtant **simple, brève et accessible à tous**. Il suffit de connaître son déroulement et quelques invocations.
+
+> **Avertissement :** les points de consensus sont présentés comme tels. Quand les écoles juridiques divergent, la divergence est signalée. Suivez la pratique de votre imam ou de l'école de votre mosquée : une prière faite derrière lui est valide.
+
+---
+
+## 1. Statut et mérite de la prière funéraire
+
+La *Salat al-Janaza* est une **obligation communautaire** (*fard kifaya*) : si un nombre suffisant de musulmans l'accomplit, les autres en sont déchargés. Si personne ne la fait, toute la communauté en porte le péché. C'est l'un des droits du musulman sur son frère.
+
+Son mérite est immense. Le Prophète ﷺ a dit :
+
+> *« Celui qui assiste à la prière funéraire jusqu'à ce qu'elle soit accomplie aura un qirat ; et celui qui reste jusqu'à l'inhumation aura deux qirats. » On demanda : « Que sont deux qirats ? » Il répondit : « Comme deux grandes montagnes. »* (Bukhari 1325 ; Muslim 945)
+
+Il a aussi enseigné que le nombre de ceux qui prient compte :
+
+> *« Si un musulman meurt et que quarante hommes, n'associant rien à Allah, prient pour lui, Allah accepte leur intercession en sa faveur. »* (Muslim 948)
+
+Et à propos des rangs :
+
+> *« Tout musulman qui meurt et sur lequel prient trois rangées de musulmans, la miséricorde lui est assurée. »* (Abu Dawud 3166 ; at-Tirmidhi 1028)
+
+Malik ibn Hubayra, le narrateur, répartissait donc les fidèles en **trois rangs**, même quand ils étaient peu nombreux. Si vous êtes présent, ne restez pas en retrait : chaque personne en plus est une intercession en plus.
+
+---
+
+## 2. Les conditions avant de prier
+
+La prière funéraire est une vraie prière, avec des conditions proches des autres :
+
+- **Être en état de pureté** : petite ablution (*wudu'*) au minimum. Un avis minoritaire l'autorise sans ablution, mais la position des quatre écoles est de la faire avec.
+- **Couvrir sa 'awra**, comme pour toute prière.
+- **Se tourner vers la qibla.**
+- **Avoir l'intention** (*niyya*) dans le cœur, sans la prononcer : prier pour ce défunt.
+- **Le défunt est présent**, lavé et enveloppé dans son linceul, **placé devant l'assemblée**. Voir l'article [*Les carrés musulmans en France*](/conseils/carres-musulmans-droit-funeraire-france) pour la toilette, le linceul et les aspects pratiques en France.
+
+**Où prier ?** Dans la mosquée ou sur le parvis, au cimetière, ou en tout endroit propre. Le Prophète ﷺ a prié pour Suhayl ibn Bayda dans la mosquée (Muslim 973), ce qui montre que c'est permis.
+
+---
+
+## 3. Le déroulement, étape par étape
+
+On prie **debout**, du début à la fin. Il n'y a **ni inclinaison (*ruku'*), ni prosternation (*sujud*), ni assise** : la prière se compose de quatre *takbirs* et d'un salut.
+
+### Position de l'imam et du défunt
+
+L'imam se place **face à la tête du défunt s'il s'agit d'un homme, et face au milieu du corps s'il s'agit d'une femme**. Samura ibn Jundab raconte qu'il a prié derrière le Prophète ﷺ sur une femme morte en couches, et qu'il se tint au milieu d'elle (Bukhari 1331 ; Muslim 964). Les fidèles se placent derrière lui, en rangs serrés comme pour une prière ordinaire.
+
+Si plusieurs défunts sont présents, une seule prière suffit pour tous.
+
+### Premier takbir : « Allahu akbar »
+
+On lève les mains jusqu'aux épaules (ou aux oreilles) comme à l'ouverture de toute prière, puis on les place sur la poitrine ou sous le nombril, selon l'école. On récite ensuite, tout bas et dans cet ordre, les trois éléments suivants.
+
+**① La formule de protection (*ta'awwudh*) :**
+
+> أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ
+>
+> *A'udhu billahi minash-shaytanir-rajim.*
+>
+> « Je cherche refuge auprès d'Allah contre Satan, le maudit. »
+
+**② La basmala :**
+
+> بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+>
+> *Bismillahir-Rahmanir-Rahim.*
+>
+> « Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. »
+
+**③ La sourate Al-Fatiha** (Coran 1:1-7) :
+
+> الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ
+>
+> *Al-hamdu lillahi Rabbil-'alamin.*
+>
+> « Louange à Allah, Seigneur des mondes. »
+>
+> الرَّحْمَٰنِ الرَّحِيمِ
+>
+> *Ar-Rahmanir-Rahim.*
+>
+> « Le Tout Miséricordieux, le Très Miséricordieux. »
+>
+> مَالِكِ يَوْمِ الدِّينِ
+>
+> *Maliki yawmid-din.*
+>
+> « Maître du Jour de la rétribution. »
+>
+> إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+>
+> *Iyyaka na'budu wa iyyaka nasta'in.*
+>
+> « C'est Toi que nous adorons, et c'est Toi dont nous implorons le secours. »
+>
+> اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ
+>
+> *Ihdinas-siratal-mustaqim.*
+>
+> « Guide-nous dans le droit chemin. »
+>
+> صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ
+>
+> *Siratal-ladhina an'amta 'alayhim, ghayril-maghdubi 'alayhim wa lad-dallin.*
+>
+> « Le chemin de ceux que Tu as comblés de bienfaits, non pas de ceux qui encourent Ta colère, ni des égarés. »
+
+Puis on reste debout, sans rien ajouter, jusqu'au deuxième takbir.
+
+Le Prophète ﷺ a prié sur Najashi avec quatre takbirs (Bukhari 1245 ; Muslim 951). Quant à la Fatiha, Ibn 'Abbas la récita à voix haute à une occasion, et dit : *« Pour que vous sachiez que c'est la Sunna. »* (Bukhari 1335)
+
+*Divergence :* les chafiites et les hanbalites comptent la Fatiha parmi les piliers de cette prière. Les hanafites récitent à la place une louange (*thana'*) : *Subhanaka Allahumma wa bihamdika...* Les malikites n'exigent pas la Fatiha, mais ne la déconseillent pas. Dans la pratique, la plupart des imams en France récitent la Fatiha.
+
+### Deuxième takbir : la prière sur le Prophète ﷺ
+
+Sans lever les mains (sauf dans l'école hanbalite, qui les lève à chaque takbir), on dit « Allahu akbar », puis on récite **les salutations sur le Prophète ﷺ**. La version minimale est :
+
+> اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ
+>
+> *Allahumma salli 'ala Muhammad.*
+>
+> « Ô Allah, prie sur Muhammad. »
+
+Le mieux est de réciter **la formule complète de la prière ibrahimienne**, celle du tashahhud :
+
+> اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ
+>
+> *Allahumma salli 'ala Muhammadin wa 'ala ali Muhammad, kama sallayta 'ala Ibrahima wa 'ala ali Ibrahim, innaka Hamidun Majid. Allahumma barik 'ala Muhammadin wa 'ala ali Muhammad, kama barakta 'ala Ibrahima wa 'ala ali Ibrahim, innaka Hamidun Majid.*
+
+### Troisième takbir : l'invocation pour le défunt
+
+C'est **le cœur de la prière**, son but même. Le Prophète ﷺ a dit :
+
+> *« Quand vous priez sur un mort, invoquez sincèrement pour lui. »* (Abu Dawud 3199 ; Ibn Majah 1497)
+
+Il faut donc invoquer **en connaissance de ce que l'on dit** et avec le cœur présent, pas seulement par répétition. Voici les invocations les plus connues, que l'on retrouve aussi dans la [Citadelle du Musulman](/hisn/55).
+
+**Pour un adulte (homme) :**
+
+> اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ
+>
+> *Allahummaghfir lahu warhamhu, wa 'afihi wa'fu 'anhu, wa akrim nuzulahu, wa wassi' mudkhalahu, waghsilhu bilma'i wath-thalji wal-barad, wa naqqihi minal-khataya kama naqqaytath-thawbal-abyada minad-danas, wa abdilhu daran khayran min darihi, wa ahlan khayran min ahlihi, wa zawjan khayran min zawjihi, wa adkhilhul-jannah, wa a'idhhu min 'adhabil-qabri wa 'adhabin-nar.*
+
+« Ô Allah, pardonne-lui et fais-lui miséricorde, accorde-lui le salut et efface ses fautes. Honore son accueil et élargis son entrée. Lave-le avec l'eau, la neige et la grêle, et purifie-le de ses péchés comme on purifie un vêtement blanc de la souillure. Donne-lui une demeure meilleure que la sienne, une famille meilleure que la sienne et un conjoint meilleur que le sien. Fais-le entrer au Paradis et protège-le du châtiment de la tombe et du Feu. »
+
+'Awf ibn Malik raconte avoir entendu le Prophète ﷺ dire cette invocation lors d'une prière funéraire, et avoir souhaité que le mort soit lui-même, tant l'invocation était belle (Muslim 963).
+
+**Pour les vivants et les morts, en général :**
+
+> اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الإِيمَانِ. اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تُضِلَّنَا بَعْدَهُ
+>
+> *Allahummaghfir li-hayyina wa mayyitina, wa shahidina wa gha'ibina, wa saghirina wa kabirina, wa dhakarina wa unthana. Allahumma man ahyaytahu minna fa-ahyihi 'alal-islam, wa man tawaffaytahu minna fatawaffahu 'alal-iman. Allahumma la tahrimna ajrahu wa la tudillana ba'dah.*
+
+« Ô Allah, pardonne à nos vivants et à nos morts, à ceux qui sont présents et à ceux qui sont absents, à nos petits et à nos grands, à nos hommes et à nos femmes. Ô Allah, celui que Tu fais vivre parmi nous, fais-le vivre dans l'islam, et celui que Tu rappelles à Toi, rappelle-le dans la foi. Ô Allah, ne nous prive pas de sa récompense et ne nous égare pas après lui. » (Abu Dawud 3201 ; at-Tirmidhi 1024 ; Ibn Majah 1498)
+
+**Pour une femme**, on remplace les pronoms par le féminin : *Allahummaghfir laha warhamha, wa 'afiha wa'fu 'anha...*, et ainsi de suite. **Pour plusieurs défunts**, on met le pluriel : *lahum, warhamhum...*
+
+**Pour un enfant :**
+
+> اللَّهُمَّ اجْعَلْهُ فَرَطًا وَذُخْرًا لِوَالِدَيْهِ، وَشَفِيعًا مُجَابًا. اللَّهُمَّ ثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَعْظِمْ بِهِ أُجُورَهُمَا، وَأَلْحِقْهُ بِصَالِحِ الْمُؤْمِنِينَ، وَاجْعَلْهُ فِي كَفَالَةِ إِبْرَاهِيمَ، وَقِهِ بِرَحْمَتِكَ عَذَابَ الْجَحِيمِ
+>
+> *Allahummaj'alhu faratan wa dhukhran liwalidayhi, wa shafi'an mujaba. Allahumma thaqqil bihi mawazinahuma, wa a'zim bihi ujurahuma, wa alhiqhu bisalihil-mu'minin, waj'alhu fi kafalati Ibrahim, wa qihi birahmatika 'adhabal-jahim.*
+
+« Ô Allah, fais de lui un précurseur et un trésor pour ses parents, et un intercesseur exaucé. Ô Allah, alourdis par lui leurs balances et accrois leur récompense. Rattache-le aux croyants vertueux, place-le sous la garde d'Ibrahim et préserve-le par Ta miséricorde du châtiment de l'Enfer. »
+
+C'est l'invocation que rapportait al-Hasan al-Basri pour l'enfant, après avoir récité la Fatiha (cité par al-Bukhari avant le hadith 1335). On la retrouve dans la [Citadelle du Musulman](/hisn/56).
+
+Si vous ne connaissez par cœur aucune de ces invocations, **invoquez en français ou dans votre langue**, avec sincérité : le but est de demander pardon et miséricorde pour le défunt. Mieux vaut une invocation simple et comprise qu'un texte arabe récité sans le sens.
+
+### Quatrième takbir, puis le salut
+
+On dit « Allahu akbar » une quatrième fois. Il est recommandé de **rester un court instant** pour invoquer encore. 'Abdullah ibn Abi Awfa prit quatre takbirs sur sa fille, puis demeura debout autant qu'entre deux takbirs, demandant pardon et invoquant, et dit : *« Le Messager d'Allah ﷺ faisait ainsi. »* (Ibn Majah 1503)
+
+On invoque alors par exemple :
+
+> اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ وَلَا تَفْتِنَّا بَعْدَهُ وَاغْفِرْ لَنَا وَلَهُ
+>
+> *Allahumma la tahrimna ajrahu wa la taftinna ba'dahu waghfir lana wa lahu.*
+>
+> « Ô Allah, ne nous prive pas de sa récompense, ne nous éprouve pas après lui, et pardonne-nous ainsi qu'à lui. »
+
+Enfin on termine par le **salut** (*taslim*) : « *As-salamu 'alaykum wa rahmatullah* ». On peut dire un seul salut, vers la droite (position des malikites et des hanbalites dans l'un de leurs avis), ou deux, vers la droite et vers la gauche (position des hanafites et des chafiites). Les deux pratiques ont des fondements chez les compagnons : suivez votre imam.
+
+---
+
+## 4. Tout en un coup d'œil
+
+| Takbir | Ce que l'on fait |
+|---|---|
+| **1er** | Fatiha (les hanafites : louange *Subhanaka...*) |
+| **2e** | Salutations sur le Prophète ﷺ (prière ibrahimienne) |
+| **3e** | Invocation pour le défunt |
+| **4e** | Court moment d'invocation, puis salut |
+
+La récitation de la prière funéraire se fait **à voix basse** (sauf les takbirs et le salut, que l'imam prononce à voix audible).
+
+Si vous **arrivez en retard**, rejoignez l'imam au takbir où il en est, sans attendre le suivant. Quand il fait le salut, **complétez les takbirs manquants** (avec leurs invocations si possible), puis saluez. Certains savants, notamment en cas d'urgence avant que le corps soit enlevé, autorisent à enchaîner les takbirs sans invocation complète.
+
+---
+
+## 5. Questions fréquentes
+
+### Une personne peut-elle prier seule ?
+
+Oui. La prière en congrégation est la règle, mais la prière funéraire d'une seule personne est valide et suffit à décharger la communauté.
+
+### Les femmes peuvent-elles prier la janaza ?
+
+Oui, avec les hommes ou séparément. Umm 'Atiyya dit : *« Il nous était interdit de suivre les cortèges funèbres, mais cela ne nous a pas été imposé avec rigueur. »* (Bukhari 1278 ; Muslim 938) La prière sur le défunt est ouverte à toutes ; **suivre le cortège jusqu'à la tombe** est déconseillé aux femmes, et la majorité des savants le considèrent comme réprouvé (*makruh*) plutôt qu'interdit.
+
+### La prière funéraire exige-t-elle la présence du corps ?
+
+Le Prophète ﷺ a annoncé la mort de Najashi, roi d'Abyssinie, le jour de son décès, puis a prié sur lui avec les compagnons sans que son corps soit là (Bukhari 1245 ; Muslim 951). Les savants divergent :
+
+- **Chafiites et hanbalites :** la prière sur l'absent (*salat al-gha'ib*) est permise.
+- **Hanafites et malikites :** elle n'est pas permise, car ils y voient un cas particulier à Najashi, qui n'avait personne pour prier sur lui.
+
+Dans tous les cas, on peut **invoquer pour lui** à tout moment.
+
+### Sur qui prie-t-on ?
+
+Sur **tout musulman**, y compris celui qui a commis des péchés. Salama ibn al-Akwa' rapporte que le Prophète ﷺ refusa un jour de prier sur un homme mort endetté, puis, après qu'un compagnon eut pris la dette à sa charge, il pria sur lui (Bukhari 2289). Il avait lui-même invité les compagnons à prier sur leur frère. On ne prie pas sur un non-musulman, car Allah l'interdit (Coran 9:84).
+
+Pour le **nouveau-né ou le fœtus**, les savants divergent. L'avis le plus répandu est qu'on prie sur lui s'il est né vivant ou s'il a dépassé quatre mois de grossesse, moment où l'âme est insufflée.
+
+### Peut-on prier pendant les heures interdites ?
+
+'Uqba ibn 'Amir rapporte que le Prophète ﷺ nous interdisait trois moments pour prier ou enterrer nos morts : au lever du soleil, à son zénith et quand il décline vers le coucher (Muslim 831). Les savants en tirent des avis différents ; l'essentiel est de ne pas retarder l'inhumation sans nécessité.
+
+### Doit-on se lever au passage d'un cortège funèbre ?
+
+Cette pratique a existé au début de l'islam, puis a été abandonnée : 'Ali ibn Abi Talib dit que le Prophète ﷺ s'était levé, puis s'était ensuite assis (Muslim 962).
+
+---
+
+## 6. Après la prière : les gestes qui comptent
+
+- **Accompagner le cortège jusqu'au cimetière** (pour les hommes), c'est gagner le second qirat. Le Prophète ﷺ a ordonné de **hâter le convoi** (Bukhari 1315 ; Muslim 944).
+- **Invoquer pour le défunt après l'enterrement**. Quand on avait fini d'enterrer le mort, le Prophète ﷺ s'arrêtait près de la tombe et disait : *« Demandez pardon pour votre frère et demandez pour lui la fermeté, car il est maintenant interrogé. »* (Abu Dawud 3221)
+- **Consoler la famille.** L'invocation de condoléances figure dans la [Citadelle du Musulman](/hisn/57).
+- **Se rappeler que nous suivrons.** Le Prophète ﷺ a dit : *« Multipliez le rappel de ce qui détruit les plaisirs : la mort. »* (at-Tirmidhi 2307 ; an-Nasa'i 1824) La prière funéraire n'est pas seulement un droit du mort. C'est aussi un rappel pour ceux qui restent.
+
+---
+
+## En résumé
+
+- La prière funéraire est une **obligation communautaire** d'un mérite immense : un qirat « comme une montagne ».
+- **Conditions :** ablution, 'awra couverte, qibla, intention, défunt présent devant les fidèles.
+- **Déroulement :** debout, sans inclinaison ni prosternation, avec quatre takbirs.
+  1. **1er takbir :** Fatiha ;
+  2. **2e takbir :** prière sur le Prophète ﷺ ;
+  3. **3e takbir :** invocation sincère pour le défunt ;
+  4. **4e takbir :** court moment d'invocation, puis salut.
+- L'imam se place **face à la tête de l'homme, face au milieu du corps de la femme.**
+- Une invocation sincère dans sa propre langue vaut mieux qu'un texte arabe non compris.
+- Quand les écoles divergent (Fatiha, nombre de saluts, prière sur l'absent), **suivez votre imam**.
+
+---
+
+## Sources
+
+- **Coran :** sourate At-Tawba, verset 84.
+- **Hadiths :** Al-Bukhari n°1245, 1278, 1315, 1325, 1331, 1335, 2289 ; Muslim n°831, 938, 944, 945, 948, 951, 962, 963, 964, 973 ; Abu Dawud n°3166, 3199, 3201, 3221 ; at-Tirmidhi n°1024, 1028, 2307 ; Ibn Majah n°1497, 1498, 1503 ; an-Nasa'i n°1824. Numérotation de sunnah.com.
+- **Ouvrages :** an-Nawawi, *Al-Majmu' Sharh al-Muhadhdhab* et *Riyad as-Salihin* (Livre des funérailles) ; Ibn Qudama, *Al-Mughni* ; al-Albani, *Ahkam al-Jana'iz wa Bid'ihā* ; Ibn Hajar, *Fath al-Bari* (Livre des funérailles).
+- **À lire aussi :** [*Les carrés musulmans en France*](/conseils/carres-musulmans-droit-funeraire-france) ; [Invocations de la prière funéraire (Hisn al-Muslim)](/hisn/55).
+`
     }
 ];
