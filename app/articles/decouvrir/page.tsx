@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-    title: 'Découvrir — Conseils & Sagesse',
+    title: 'Découvrir — Articles & Sagesse',
     description: 'Swipez pour découvrir des articles spirituels, des sagesses et des conseils pratiques pour votre cheminement islamique.',
 };
 

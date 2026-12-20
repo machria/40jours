@@ -1,12 +1,12 @@
 import { Suspense } from 'react';
-import ConseilsContent from './ConseilsContent';
+import ArticlesContent from './ArticlesContent';
 import { BookOpen, Sparkles, Zap, Bookmark } from 'lucide-react';
 import Link from 'next/link';
 import { articles } from '@/data/advice';
 
 export const revalidate = false;
 
-export default function ConseilsPage() {
+export default function ArticlesPage() {
     return (
         <div className="mb-20 md:mb-8 md:pl-72">
             {/* Gradient Hero — inspired by /hisn */}
@@ -19,7 +19,7 @@ export default function ConseilsPage() {
                         <Sparkles className="w-3 h-3" />
                         Bibliothèque spirituelle
                     </span>
-                    <h1 className="text-3xl md:text-4xl font-black tracking-tight">Conseils & Sagesse</h1>
+                    <h1 className="text-3xl md:text-4xl font-black tracking-tight">Articles & Sagesse</h1>
                     <p className="text-muted-foreground max-w-xl">
                         Articles, méthodes et réflexions pour accompagner votre cheminement spirituel.
                     </p>
@@ -33,7 +33,7 @@ export default function ConseilsPage() {
                             5 catégories
                         </div>
                         <Link
-                            href="/conseils/decouvrir"
+                            href="/articles/decouvrir"
                             className="flex items-center gap-1.5 bg-primary text-primary-foreground px-3 py-1.5 rounded-full hover:bg-primary/90 transition-all hover:scale-105 active:scale-95 shadow-sm shadow-primary/30"
                         >
                             <Zap className="w-3.5 h-3.5" />
@@ -58,7 +58,7 @@ export default function ConseilsPage() {
                         ))}
                     </div>
                 }>
-                    <ConseilsContent />
+                    <ArticlesContent />
                 </Suspense>
             </div>
         </div>

@@ -90,7 +90,7 @@ Le Fast Origin Transfer Vercel dépasse 50 MB/jour. Chaque requête qui ne peut 
 │   ├── search/             # Recherche
 │   ├── social/             # Groupes et leaderboard
 │   ├── settings/           # Paramètres utilisateur
-│   ├── conseils/           # Conseils islamiques
+│   ├── articles/           # Articles islamiques (ex-/conseils, redirigé)
 │   ├── actions/            # Server Actions (tafsir.ts, quiz.ts)
 │   ├── sitemap.ts          # Sitemap dynamique
 │   ├── robots.ts           # Robots.txt

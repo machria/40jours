@@ -189,7 +189,7 @@ export default function FavorisUnified({ initialVerses, initialHadiths, initialA
                             label="Aucun article sauvegardé"
                             sub="Sauvegarde des articles depuis le feed Découvrir."
                             cta="Découvrir des articles"
-                            href="/conseils/decouvrir"
+                            href="/articles/decouvrir"
                         />
                     ) : (
                         articles.map((a, i) => {
@@ -198,7 +198,7 @@ export default function FavorisUnified({ initialVerses, initialHadiths, initialA
                             return (
                                 <Link
                                     key={`${a.slug}-${i}`}
-                                    href={`/conseils/${a.slug}`}
+                                    href={`/articles/${a.slug}`}
                                     className="block bg-card border rounded-xl p-4 space-y-2 hover:border-primary/40 transition-colors group"
                                 >
                                     <div className="flex items-center gap-2">

@@ -240,7 +240,7 @@ function TagPills({ article, max = 2 }: { article: Article; max?: number }) {
 
 // ─── Composant principal ───────────────────────────────────────────────────────
 
-export default function ConseilsContent() {
+export default function ArticlesContent() {
     const searchParams = useSearchParams();
     const initialCat = searchParams.get('cat') ?? 'Tout';
 
@@ -516,7 +516,7 @@ function SpotlightCard({ article }: { article: Article }) {
     const emoji = CATEGORY_EMOJI[article.category] ?? '✨';
     const accent = CATEGORY_ACCENT[article.category];
     return (
-        <Link href={`/conseils/${article.slug}`} className="group block h-full">
+        <Link href={`/articles/${article.slug}`} className="group block h-full">
             <article className="relative h-full flex flex-col overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/40 hover:shadow-xl transition-all duration-300">
                 <div className={cn(
                     "h-1 w-full",
@@ -564,7 +564,7 @@ function ArticleCard({ article, index, total, showCategory }: {
             "group bg-card hover:bg-muted/20 border border-l-4 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300",
             accent?.border ?? 'border-l-primary'
         )}>
-            <Link href={`/conseils/${article.slug}`} className="block p-5">
+            <Link href={`/articles/${article.slug}`} className="block p-5">
                 <div className="flex gap-4 items-start">
                     {total > 1 && (
                         <div className="shrink-0 flex items-center justify-center w-7 h-7 rounded-full bg-muted text-muted-foreground text-xs font-bold mt-0.5">
@@ -610,7 +610,7 @@ function ArticleListRow({ article, index }: { article: Article; index: number })
     const tags = getArticleTags(article).slice(0, 2);
     return (
         <Link
-            href={`/conseils/${article.slug}`}
+            href={`/articles/${article.slug}`}
             className="group flex items-center gap-3 px-4 py-3 hover:bg-muted/40 transition-colors"
         >
             <span className="text-xs text-muted-foreground/40 font-mono w-5 shrink-0 text-right">{index + 1}</span>

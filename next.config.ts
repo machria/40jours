@@ -29,6 +29,13 @@ const nextConfig: NextConfig = {
   experimental: {
     // other experimental options if needed
   } as any,
+  async redirects() {
+    // Ancienne section /conseils renommée /articles (anciens liens partagés, SEO)
+    return [
+      { source: '/conseils', destination: '/articles', permanent: true },
+      { source: '/conseils/:path*', destination: '/articles/:path*', permanent: true },
+    ];
+  },
   async headers() {
     return [
       // JSON statiques publics — règle générale EN PREMIER (les règles suivantes l'écrasent)

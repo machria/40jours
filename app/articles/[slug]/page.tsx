@@ -49,11 +49,11 @@ export default async function ArticlePage({ params }: PageProps) {
         <div className="container max-w-3xl mx-auto py-8 mb-20 md:mb-12 md:pl-72 px-4">
             {/* Back Link */}
             <Link
-                href="/conseils"
+                href="/articles"
                 className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors mb-8"
             >
                 <ArrowLeft className="w-4 h-4" />
-                Retour aux conseils
+                Retour aux articles
             </Link>
 
             <article className="prose prose-slate dark:prose-invert max-w-none">
@@ -62,7 +62,7 @@ export default async function ArticlePage({ params }: PageProps) {
                     {/* Category badge */}
                     <div className="mb-4">
                         <Link
-                            href={`/conseils?cat=${encodeURIComponent(article.category)}`}
+                            href={`/articles?cat=${encodeURIComponent(article.category)}`}
                             className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                         >
                             <span>{emoji}</span>
@@ -141,7 +141,7 @@ export default async function ArticlePage({ params }: PageProps) {
             <nav className="grid grid-cols-2 gap-4" aria-label="Navigation entre articles">
                 {prevArticle ? (
                     <Link
-                        href={`/conseils/${prevArticle.slug}`}
+                        href={`/articles/${prevArticle.slug}`}
                         className="group flex flex-col gap-1 p-4 rounded-xl border border-border hover:border-primary/50 hover:bg-muted/30 transition-all"
                     >
                         <span className="flex items-center gap-1 text-xs text-muted-foreground group-hover:text-primary transition-colors">
@@ -159,7 +159,7 @@ export default async function ArticlePage({ params }: PageProps) {
 
                 {nextArticle ? (
                     <Link
-                        href={`/conseils/${nextArticle.slug}`}
+                        href={`/articles/${nextArticle.slug}`}
                         className="group flex flex-col gap-1 p-4 rounded-xl border border-border hover:border-primary/50 hover:bg-muted/30 transition-all text-right"
                     >
                         <span className="flex items-center justify-end gap-1 text-xs text-muted-foreground group-hover:text-primary transition-colors">
@@ -187,7 +187,7 @@ export default async function ArticlePage({ params }: PageProps) {
                         {relatedArticles.map((related) => (
                             <Link
                                 key={related.slug}
-                                href={`/conseils/${related.slug}`}
+                                href={`/articles/${related.slug}`}
                                 className="group flex justify-between items-center gap-4 p-4 rounded-xl border border-border hover:border-primary/50 hover:bg-muted/30 transition-all"
                             >
                                 <div className="space-y-1 min-w-0">
@@ -208,7 +208,7 @@ export default async function ArticlePage({ params }: PageProps) {
 
             <div className="mt-8 text-center">
                 <Link
-                    href="/conseils"
+                    href="/articles"
                     className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-muted hover:bg-muted/80 text-sm font-medium transition-colors"
                 >
                     <ArrowLeft className="w-4 h-4" />

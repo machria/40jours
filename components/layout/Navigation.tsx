@@ -71,7 +71,7 @@ export default function Navigation() {
                 { href: '/99-noms', label: '99 Noms d\'Allah', icon: Sparkles },
                 { href: '/hadith', label: 'Hadith', icon: MessageSquareQuote },
                 { href: '/hadith/nawawi', label: 'Portail des 40 hadiths', icon: ListOrdered },
-                { href: '/conseils', label: 'Conseils', icon: Lightbulb },
+                { href: '/articles', label: 'Articles', icon: Lightbulb },
             ],
         },
     ];

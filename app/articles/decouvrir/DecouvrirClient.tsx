@@ -395,7 +395,7 @@ export default function DecouvrirClient({ articles }: DecouvrirClientProps) {
             navigator.share({
                 title: article.title,
                 text: article.excerpt,
-                url: `/conseils/${article.slug}`,
+                url: `/articles/${article.slug}`,
             }).catch(() => {});
         }
     }, []);
@@ -405,11 +405,11 @@ export default function DecouvrirClient({ articles }: DecouvrirClientProps) {
             {/* Top HUD */}
             <div className="fixed top-0 left-0 right-0 md:left-64 z-[60] flex items-center justify-between px-4 pt-3 pb-2 pointer-events-none">
                 <Link
-                    href="/conseils"
+                    href="/articles"
                     className="pointer-events-auto flex items-center gap-1.5 text-white/90 hover:text-white bg-black/40 backdrop-blur-md rounded-full px-3 py-1.5 text-sm font-medium transition-colors"
                 >
                     <ArrowLeft className="w-4 h-4" />
-                    Conseils
+                    Articles
                 </Link>
                 <span className="text-white/50 bg-black/30 backdrop-blur-md rounded-full px-2.5 py-1 text-xs font-mono">
                     {currentIndex + 1} / {feed.length}
@@ -607,7 +607,7 @@ function ArticleCard({
                     </div>
 
                     <Link
-                        href={`/conseils/${article.slug}`}
+                        href={`/articles/${article.slug}`}
                         className="flex items-center justify-center gap-2 w-full py-3.5 rounded-2xl font-bold text-sm transition-all active:scale-95"
                         style={{ background: cfg.accent, color: '#000' }}
                     >
@@ -722,7 +722,7 @@ function ArticleCard({
                     style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%)' }}
                 >
                     <Link
-                        href={`/conseils/${article.slug}`}
+                        href={`/articles/${article.slug}`}
                         className="flex items-center justify-center gap-2 w-full py-3.5 rounded-2xl font-bold text-sm transition-all active:scale-95"
                         style={{ background: cfg.accent, color: '#000' }}
                     >

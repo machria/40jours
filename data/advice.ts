@@ -10969,7 +10969,7 @@ Comprendre cette cohérence d'ensemble change la façon dont on vit chaque pilie
 - **Sourate Al-Baqarah**, 2:185 — "Allah veut pour vous la facilité".
 - **Sahih al-Bukhari**, n°8 ; **Sahih Muslim**, n°16 — le hadith des cinq piliers rapporté par Ibn Umar.
 - **Sahih Muslim**, n°8 — le hadith de Jibril sur l'Islam, l'Iman et l'Ihsan.
-- En complément : nos articles [*"Shahada : la phrase la plus courte, la plus lourde de conséquences"*](/conseils/importance-shahada-declaration-foi), [*"L'importance de la prière au quotidien : ce rendez-vous qui change tout"*](/conseils/importance-priere-quotidienne), [*"L'importance de la Zakat : purifier ce qu'on possède, libérer ce qu'on aime"*](/conseils/importance-zakat-purification-richesse), [*"L'importance du jeûne : l'école silencieuse de la maîtrise de soi"*](/conseils/importance-jeune-ramadan-maitrise-de-soi), [*"L'importance du Hajj : le voyage qui rassemble toute une vie"*](/conseils/importance-hajj-voyage-d-une-vie) et [*"Aqeedah pour débutants : Les 6 piliers de la foi expliqués"*](/conseils/aqeedah-6-piliers-foi-debutants).
+- En complément : nos articles [*"Shahada : la phrase la plus courte, la plus lourde de conséquences"*](/articles/importance-shahada-declaration-foi), [*"L'importance de la prière au quotidien : ce rendez-vous qui change tout"*](/articles/importance-priere-quotidienne), [*"L'importance de la Zakat : purifier ce qu'on possède, libérer ce qu'on aime"*](/articles/importance-zakat-purification-richesse), [*"L'importance du jeûne : l'école silencieuse de la maîtrise de soi"*](/articles/importance-jeune-ramadan-maitrise-de-soi), [*"L'importance du Hajj : le voyage qui rassemble toute une vie"*](/articles/importance-hajj-voyage-d-une-vie) et [*"Aqeedah pour débutants : Les 6 piliers de la foi expliqués"*](/articles/aqeedah-6-piliers-foi-debutants).
 `
     },
     {
@@ -11039,7 +11039,7 @@ La Shahada n'est pas un mot de passe qu'on prononce une fois pour accéder à l'
 - **Sahih al-Bukhari**, n°128 ; **Sahih Muslim**, n°32 — la Shahada prononcée sincèrement du fond du cœur.
 - **Sahih Muslim**, n°916 — faire réciter la Shahada aux mourants.
 - **Sunan al-Tirmidhi**, n°2639 ; **Sunan Ibn Majah**, n°4300 (authentifié par Al-Albani) — le hadith de la carte (*bitaqa*).
-- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/conseils/cinq-piliers-islam-fondations-vie-musulmane) et [*"L'importance de la prière au quotidien : ce rendez-vous qui change tout"*](/conseils/importance-priere-quotidienne).
+- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/articles/cinq-piliers-islam-fondations-vie-musulmane) et [*"L'importance de la prière au quotidien : ce rendez-vous qui change tout"*](/articles/importance-priere-quotidienne).
 `
     },
     {
@@ -11102,7 +11102,7 @@ C'est cette épreuve, précisément, qui fait de la Zakat un pilier et non une s
 - **Sahih al-Bukhari**, n°1403 — l'image du serpent, châtiment de celui qui néglige la Zakat.
 - **Sahih Muslim**, n°987 — l'avertissement pour les propriétaires de bétail qui négligent leur dû.
 - **Sahih Muslim**, n°2588 — "la charité n'appauvrit jamais celui qui la pratique".
-- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/conseils/cinq-piliers-islam-fondations-vie-musulmane), [*"Shahada : la phrase la plus courte, la plus lourde de conséquences"*](/conseils/importance-shahada-declaration-foi) et [*"Rizq Halal : Pourquoi l'argent permis change tout dans votre vie"*](/conseils/argent-halal-rizq-benediction).
+- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/articles/cinq-piliers-islam-fondations-vie-musulmane), [*"Shahada : la phrase la plus courte, la plus lourde de conséquences"*](/articles/importance-shahada-declaration-foi) et [*"Rizq Halal : Pourquoi l'argent permis change tout dans votre vie"*](/articles/argent-halal-rizq-benediction).
 `
     },
     {
@@ -11168,7 +11168,7 @@ Le jeûne semble, de l'extérieur, être le plus austère des cinq piliers. Il e
 - **Sahih al-Bukhari**, n°1896 ; **Sahih Muslim**, n°1152 — la porte Ar-Rayyan réservée à ceux qui jeûnent.
 - **Sahih al-Bukhari**, n°1903 — abandonner le mensonge, condition première du jeûne.
 - **Sahih al-Bukhari**, n°1904 ; **Sahih Muslim**, n°1151 — le hadith Qudsi et les deux joies du jeûneur.
-- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/conseils/cinq-piliers-islam-fondations-vie-musulmane) et [*"L'importance de la Zakat : purifier ce qu'on possède, libérer ce qu'on aime"*](/conseils/importance-zakat-purification-richesse).
+- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/articles/cinq-piliers-islam-fondations-vie-musulmane) et [*"L'importance de la Zakat : purifier ce qu'on possède, libérer ce qu'on aime"*](/articles/importance-zakat-purification-richesse).
 `
     },
     {
@@ -11230,7 +11230,7 @@ C'est peut-être pour cela que ce voyage, une fois dans une vie, laisse une trac
 - **Sahih al-Bukhari**, n°1521 ; **Sahih Muslim**, n°1350 — revenir du Hajj pur comme au jour de sa naissance.
 - **Sahih al-Bukhari**, n°1773 ; **Sahih Muslim**, n°1349 — le Hajj Mabrur n'a pas d'autre récompense que le Paradis.
 - **Sunan Ibn Majah**, n°2893 (authentifié par Al-Albani) — les pèlerins, délégués et invités d'Allah.
-- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/conseils/cinq-piliers-islam-fondations-vie-musulmane) et [*"L'importance du jeûne : l'école silencieuse de la maîtrise de soi"*](/conseils/importance-jeune-ramadan-maitrise-de-soi).
+- En complément : nos articles [*"Les 5 piliers de l'Islam : les fondations invisibles d'une vie entière"*](/articles/cinq-piliers-islam-fondations-vie-musulmane) et [*"L'importance du jeûne : l'école silencieuse de la maîtrise de soi"*](/articles/importance-jeune-ramadan-maitrise-de-soi).
 `
     },
     {
@@ -11328,7 +11328,7 @@ C'est cette instabilité qui distingue les deux servitudes : Allah ne change jam
 - **Sourate Al-Furqan**, 25:43 — celui qui prend sa passion pour divinité.
 - **Sourate Al-Isra**, 17:1 ; **Sourate Al-Furqan**, 25:1 — le Prophète ﷺ désigné comme « Son serviteur » aux sommets de son honneur.
 - **Sahih al-Bukhari**, n°6502 — le hadith qudsi sur le rapprochement par les œuvres surérogatoires.
-- En complément : nos articles [*"Al-Mahabba : Aimer Allah — La Plus Haute Station du Cœur"*](/conseils/mahabba-amour-allah-plus-haute-station) et [*"Al-Ihsan : Adorer Allah Comme si Tu Le Voyais"*](/conseils/ihsan-adorer-allah-comme-si-tu-le-voyais).
+- En complément : nos articles [*"Al-Mahabba : Aimer Allah — La Plus Haute Station du Cœur"*](/articles/mahabba-amour-allah-plus-haute-station) et [*"Al-Ihsan : Adorer Allah Comme si Tu Le Voyais"*](/articles/ihsan-adorer-allah-comme-si-tu-le-voyais).
 `
     },
     {
@@ -11396,7 +11396,7 @@ Ibn Taymiyyah est mort en prison, séparé de sa liberté physique, de sa plume,
 - La phrase *« Que peuvent me faire mes ennemis... »* est rapportée par les biographes et disciples d'Ibn Taymiyyah, en particulier son élève **Ibn al-Qayyim al-Jawziyya**.
 - **Ibn Kathir**, *Al-Bidayah wa'l-Nihayah* — récit des dernières années et de la mort d'Ibn Taymiyyah en détention (728 H).
 - **Ibn Taymiyyah**, *Majmu' al-Fatawa* — recueil incluant une partie de ses écrits rédigés en captivité.
-- En complément : notre article [*"Al-'Ubudiyyah d'Ibn Taymiyyah : Être l'Esclave d'Allah, la Plus Haute des Libertés"*](/conseils/ibn-taymiyyah-ubudiyyah-liberte-esclave-allah).
+- En complément : notre article [*"Al-'Ubudiyyah d'Ibn Taymiyyah : Être l'Esclave d'Allah, la Plus Haute des Libertés"*](/articles/ibn-taymiyyah-ubudiyyah-liberte-esclave-allah).
 `
     },
     {
@@ -11450,7 +11450,7 @@ Ibn Ata'Illah renverse ici une hiérarchie que l'on croit évidente :
 
 > *« Une faute qui t'a laissé humble et dépendant d'Allah vaut mieux qu'un acte d'obéissance qui t'a laissé fier et imbu de toi-même. »*
 
-Ce n'est en rien un encouragement au péché. C'est un avertissement contre un danger plus insidieux que la faute elle-même : l'orgueil spirituel (*'Ujb*) qui peut naître d'un acte d'adoration accompli avec suffisance. Un péché qui pousse le cœur à l'humilité et au retour vers Allah peut, paradoxalement, rapprocher davantage de Lui qu'une bonne action qui nourrit l'ego. Cette même logique traverse notre article sur le [Riya' (l'ostentation)](/conseils/riya-ostentation-ennemi-invisible) : ce n'est pas seulement l'acte qui compte, mais l'état du cœur qui l'accompagne.
+Ce n'est en rien un encouragement au péché. C'est un avertissement contre un danger plus insidieux que la faute elle-même : l'orgueil spirituel (*'Ujb*) qui peut naître d'un acte d'adoration accompli avec suffisance. Un péché qui pousse le cœur à l'humilité et au retour vers Allah peut, paradoxalement, rapprocher davantage de Lui qu'une bonne action qui nourrit l'ego. Cette même logique traverse notre article sur le [Riya' (l'ostentation)](/articles/riya-ostentation-ennemi-invisible) : ce n'est pas seulement l'acte qui compte, mais l'état du cœur qui l'accompagne.
 
 ---
 
@@ -11479,7 +11479,7 @@ Sept siècles après sa rédaction, le *Kitab al-Hikam* continue de fonctionner 
 **Sources et bibliographie :**
 - **Ibn Ata'Illah al-Sakandari**, *Kitab al-Hikam al-'Ata'iyyah* (« Le Livre des Sentences »).
 - **Ibn Abbad al-Rundi**, *Sharh al-Hikam* — commentaire de référence sur le texte.
-- En complément : nos articles [*"Le Riya' (Ostentation) : L'ennemi invisible qui dévore les bonnes actions"*](/conseils/riya-ostentation-ennemi-invisible), [*"Le Destin (Qadar) pour les nuls"*](/conseils/destin-qadar-pour-les-nuls) et [*"La Tawba : La Porte Qui Ne Se Ferme Jamais"*](/conseils/tawba-repentir-porte-toujours-ouverte).
+- En complément : nos articles [*"Le Riya' (Ostentation) : L'ennemi invisible qui dévore les bonnes actions"*](/articles/riya-ostentation-ennemi-invisible), [*"Le Destin (Qadar) pour les nuls"*](/articles/destin-qadar-pour-les-nuls) et [*"La Tawba : La Porte Qui Ne Se Ferme Jamais"*](/articles/tawba-repentir-porte-toujours-ouverte).
 `
     },
     {
@@ -11509,7 +11509,7 @@ Rapporter tout ce qu'on entend sans vérifier, c'est déjà s'exposer au mensong
 
 ## Faible n'est pas forcément inventé
 
-Avant de passer aux exemples, une distinction essentielle, que nous détaillons dans notre article sur [la critique des transmetteurs](/conseils/jarh-tadil-critique-transmetteurs-hadith) :
+Avant de passer aux exemples, une distinction essentielle, que nous détaillons dans notre article sur [la critique des transmetteurs](/articles/jarh-tadil-critique-transmetteurs-hadith) :
 
 - **Da'if (faible)** : la chaîne présente un défaut (un transmetteur à la mémoire fragile, une rupture entre deux maillons). Le Prophète ﷺ l'a *peut-être* dit, mais on ne peut pas l'affirmer.
 - **Mawdu' (inventé)** : la phrase a été fabriquée, ou un transmetteur connu comme menteur se trouve dans la chaîne.
@@ -11533,11 +11533,11 @@ La différence peut sembler infime. Mais citer la version authentique, c'est res
 
 ### « La divergence de ma communauté est une miséricorde »
 
-Très citée pour défendre la pluralité des avis juridiques. As-Subki a indiqué n'en connaître aucune chaîne, ni authentique, ni faible, ni inventée ; Al-Albani l'a classée « sans fondement ». Certains savants ont jugé que le *sens* pouvait se défendre lorsqu'il s'agit des divergences légitimes entre juristes, et c'est ce que nous expliquons dans notre article sur [les 4 écoles juridiques](/conseils/comprendre-4-madhabs-misericorde). Mais on ne peut pas l'attribuer au Prophète ﷺ.
+Très citée pour défendre la pluralité des avis juridiques. As-Subki a indiqué n'en connaître aucune chaîne, ni authentique, ni faible, ni inventée ; Al-Albani l'a classée « sans fondement ». Certains savants ont jugé que le *sens* pouvait se défendre lorsqu'il s'agit des divergences légitimes entre juristes, et c'est ce que nous expliquons dans notre article sur [les 4 écoles juridiques](/articles/comprendre-4-madhabs-misericorde). Mais on ne peut pas l'attribuer au Prophète ﷺ.
 
 ### « Celui qui se connaît lui-même connaît son Seigneur »
 
-Cette maxime est souvent présentée comme un hadith dans les ouvrages de spiritualité. Ibn as-Sam'ani et Ibn Taymiyya l'ont rejetée comme parole prophétique, et An-Nawawi, interrogé à son sujet, a répondu qu'elle n'était pas établie (*Fatawa an-Nawawi*). Elle est parfois attribuée à des sages des premiers siècles, comme Yahya ibn Mu'adh ar-Razi. On peut méditer son sens, comme le fait Al-Ghazali dans [*L'Alchimie du Bonheur*](/conseils/ghazali-alchimie-bonheur-connaissance-soi), à condition de la présenter comme une sagesse et non comme une parole prophétique.
+Cette maxime est souvent présentée comme un hadith dans les ouvrages de spiritualité. Ibn as-Sam'ani et Ibn Taymiyya l'ont rejetée comme parole prophétique, et An-Nawawi, interrogé à son sujet, a répondu qu'elle n'était pas établie (*Fatawa an-Nawawi*). Elle est parfois attribuée à des sages des premiers siècles, comme Yahya ibn Mu'adh ar-Razi. On peut méditer son sens, comme le fait Al-Ghazali dans [*L'Alchimie du Bonheur*](/articles/ghazali-alchimie-bonheur-connaissance-soi), à condition de la présenter comme une sagesse et non comme une parole prophétique.
 
 ### « Nous sommes revenus du petit jihad vers le grand jihad »
 
@@ -11578,7 +11578,7 @@ Inutile d'être spécialiste. Quelques réflexes suffisent :
 
 1. **Demander la source** : quel recueil, quel numéro ? Un vrai hadith a une référence. Quand il n'y a qu'un « le Prophète ﷺ a dit », sans rien d'autre, c'est déjà un signal d'alerte.
 2. **Chercher le texte** dans une base fiable : [Dorar.net](https://dorar.net) (en arabe, avec le jugement des savants pour chaque version) ou [Sunnah.com](https://sunnah.com) (en anglais, avec les grades). Sur notre site, la page [Hadiths](/hadith) permet aussi de consulter les grands recueils.
-3. **Regarder le jugement**, pas seulement la présence dans un livre. Les recueils de Tirmidhi, Abu Dawud ou Ibn Majah contiennent des hadiths de tous niveaux ; seuls Bukhari et Muslim sont réputés entièrement authentiques. Notre article sur [les 6 livres de hadith](/conseils/les-6-livres-hadith-sunnisme) explique ces différences.
+3. **Regarder le jugement**, pas seulement la présence dans un livre. Les recueils de Tirmidhi, Abu Dawud ou Ibn Majah contiennent des hadiths de tous niveaux ; seuls Bukhari et Muslim sont réputés entièrement authentiques. Notre article sur [les 6 livres de hadith](/articles/les-6-livres-hadith-sunnisme) explique ces différences.
 4. **Dans le doute, s'abstenir**, ou partager l'idée sans l'attribuer au Prophète ﷺ : « Un sage a dit… », « On rapporte que… ».
 
 ## Conclusion : une marque de respect, pas de méfiance
@@ -11596,7 +11596,7 @@ Vérifier un hadith avant de le transmettre n'est pas un excès de rigueur rése
 - **Sahih al-Bukhari**, n°2652 ; **Sahih Muslim**, n°2533 — « Les meilleurs des gens sont ceux de ma génération… ».
 - **Sahih Muslim**, n°223 — « La purification est la moitié de la foi ».
 - **Ibn al-Jawzi**, *Al-Mawdu'at* ; **As-Sakhawi**, *Al-Maqasid al-Hasana* ; **Ibn al-Qayyim**, *Al-Manar al-Munif fi as-Sahih wa ad-Da'if* ; **Al-Albani**, *Silsilat al-Ahadith ad-Da'ifa wa al-Mawdu'a*.
-- En complément : nos articles [*"L'Isnad : Le système de transmission unique à l'Islam"*](/conseils/isnad-transmission-unique-islam), [*"Al-Jarh wa al-Ta'dil : La Science de la Critique des Transmetteurs"*](/conseils/jarh-tadil-critique-transmetteurs-hadith) et [*"Les Trésors du Hadith : Guide de Lecture pour Débutant"*](/conseils/guide-lecture-hadith).
+- En complément : nos articles [*"L'Isnad : Le système de transmission unique à l'Islam"*](/articles/isnad-transmission-unique-islam), [*"Al-Jarh wa al-Ta'dil : La Science de la Critique des Transmetteurs"*](/articles/jarh-tadil-critique-transmetteurs-hadith) et [*"Les Trésors du Hadith : Guide de Lecture pour Débutant"*](/articles/guide-lecture-hadith).
 `
     },
     {
@@ -11630,7 +11630,7 @@ Ibn Rajab al-Hanbali, dans son commentaire des 40 hadiths d'An-Nawawi (*Jami' al
 
 **Le premier sens est juridique : distinguer les actes entre eux.** Se laver peut être une simple douche ou un *ghusl* rituel. Ne pas manger de la journée peut être un régime ou un jeûne. Quatre unités de prière peuvent être Dhuhr ou une prière surérogatoire. C'est l'intention qui fait la différence, et c'est pourquoi les juristes en font une condition de validité de la plupart des adorations. Elle a sa place dans le cœur, et les savants s'accordent à dire que la prononcer n'est pas obligatoire. Les écoles chaféite et hanbalite jugent recommandé de la murmurer pour aider le cœur à se concentrer, tandis que les malikites, ou encore Ibn Taymiyya, préfèrent s'en abstenir.
 
-**Le second sens est spirituel : pour qui fait-on l'acte ?** C'est là qu'on retrouve l'*ikhlas*, la sincérité. *"Il ne leur a été commandé que d'adorer Allah en Lui vouant un culte exclusif."* (Sourate Al-Bayyina, 98:5) Une prière parfaitement valide sur le plan juridique peut perdre sa valeur si elle est accomplie pour être vue, comme nous l'expliquons dans notre article sur [le Riya'](/conseils/riya-ostentation-ennemi-invisible).
+**Le second sens est spirituel : pour qui fait-on l'acte ?** C'est là qu'on retrouve l'*ikhlas*, la sincérité. *"Il ne leur a été commandé que d'adorer Allah en Lui vouant un culte exclusif."* (Sourate Al-Bayyina, 98:5) Une prière parfaitement valide sur le plan juridique peut perdre sa valeur si elle est accomplie pour être vue, comme nous l'expliquons dans notre article sur [le Riya'](/articles/riya-ostentation-ennemi-invisible).
 
 ## Récompensé pour ce qu'on n'a pas fait
 
@@ -11668,7 +11668,7 @@ Si l'intention est si puissante, elle est aussi très fragile. Sufyan ath-Thawri
 
 L'intention peut être pure au début d'un acte et se troubler en cours de route : on commence une aumône pour Allah, puis on espère secrètement que quelqu'un la remarque. Les savants enseignent que si une pensée parasite survient et qu'on la repousse, l'acte reste valable. Ce n'est pas la tentation qui gâche l'intention, c'est le fait de s'y installer.
 
-Al-Ghazali consacre à ce sujet tout un livre de son *Ihya'*, le *Kitab an-Niyya wa al-Ikhlas wa as-Sidq* (« Le Livre de l'intention, de la sincérité et de la véracité »), que nous évoquons dans notre article sur [le quatrième quart de l'Ihya'](/conseils/ghazali-ihya-quart-sauvrices). Il y recommande de vérifier son intention avant l'acte, pendant l'acte, et même après, en évitant de raconter ce qu'on a fait sans raison valable.
+Al-Ghazali consacre à ce sujet tout un livre de son *Ihya'*, le *Kitab an-Niyya wa al-Ikhlas wa as-Sidq* (« Le Livre de l'intention, de la sincérité et de la véracité »), que nous évoquons dans notre article sur [le quatrième quart de l'Ihya'](/articles/ghazali-ihya-quart-sauvrices). Il y recommande de vérifier son intention avant l'acte, pendant l'acte, et même après, en évitant de raconter ce qu'on a fait sans raison valable.
 
 ## Conclusion : petits actes, grandes intentions
 
@@ -11690,7 +11690,7 @@ On croit souvent que pour se rapprocher d'Allah, il faut ajouter des actes à un
 - **Sahih al-Bukhari**, n°4341-4342 — Mu'adh ibn Jabal et son sommeil.
 - **Ibn Rajab al-Hanbali**, *Jami' al-'Ulum wa al-Hikam* — commentaire du premier hadith, paroles de Sufyan ath-Thawri et d'Ibn al-Mubarak.
 - **Al-Ghazali**, *Ihya' 'Ulum ad-Din*, *Kitab an-Niyya wa al-Ikhlas wa as-Sidq*.
-- En complément : nos articles [*"Le Riya' (Ostentation) : L'ennemi invisible qui dévore les bonnes actions"*](/conseils/riya-ostentation-ennemi-invisible), [*"Al-Ihsan : Adorer Allah Comme si Tu Le Voyais"*](/conseils/ihsan-adorer-allah-comme-si-tu-le-voyais) et [*"Muhasaba : L'Art du Bilan de l'Âme"*](/conseils/muhasaba-bilan-ame-al-muhasibi).
+- En complément : nos articles [*"Le Riya' (Ostentation) : L'ennemi invisible qui dévore les bonnes actions"*](/articles/riya-ostentation-ennemi-invisible), [*"Al-Ihsan : Adorer Allah Comme si Tu Le Voyais"*](/articles/ihsan-adorer-allah-comme-si-tu-le-voyais) et [*"Muhasaba : L'Art du Bilan de l'Âme"*](/articles/muhasaba-bilan-ame-al-muhasibi).
 `
     },
     {
@@ -11734,7 +11734,7 @@ Ibn Kathir rapporte dans son tafsir, d'après Ibn Ishaq, que les Quraysh envoyè
 
 Le Prophète ﷺ répondit : *"Je vous le dirai demain"*, sans ajouter « si Allah le veut ». La Révélation tarda alors pendant une quinzaine de jours, au point que les Quraysh se moquèrent de lui. Puis vint sourate Al-Kahf, avec les deux premiers récits, et ce rappel : *"Ne dis jamais d'une chose : 'Je la ferai demain', sans ajouter : 'Si Allah le veut'."* (18:23-24) La question de l'âme reçut sa réponse dans une autre sourate (Al-Isra', 17:85).
 
-La chaîne de ce récit est faible : Ibn Ishaq le tient d'« un vieil homme d'Égypte » dont le nom n'est pas donné. Il est pourtant repris par la plupart des exégètes (At-Tabari, Al-Qurtubi, Ibn Kathir), car il éclaire le ton de la sourate : une réponse divine à un défi, dans un moment de pression maximale pour la communauté naissante. Pour aller plus loin sur ce genre de contexte, voir notre article sur [les Asbab al-Nuzul](/conseils/asbab-nuzul-contexte-revelation-coran).
+La chaîne de ce récit est faible : Ibn Ishaq le tient d'« un vieil homme d'Égypte » dont le nom n'est pas donné. Il est pourtant repris par la plupart des exégètes (At-Tabari, Al-Qurtubi, Ibn Kathir), car il éclaire le ton de la sourate : une réponse divine à un défi, dans un moment de pression maximale pour la communauté naissante. Pour aller plus loin sur ce genre de contexte, voir notre article sur [les Asbab al-Nuzul](/articles/asbab-nuzul-contexte-revelation-coran).
 
 ## Une lecture en quatre épreuves
 
@@ -11752,7 +11752,7 @@ Allah les plonge dans un sommeil de trois cent neuf ans (18:25). À leur réveil
 
 Un homme possède deux jardins magnifiques. Grisé par sa réussite, il dit à son compagnon : *"Je ne pense pas que ceci puisse jamais périr."* (18:35) Son ami croyant lui répond par une phrase devenue une invocation du quotidien : *"Mâ shâ' Allâh, lâ quwwata illâ billâh"* (Ce qu'Allah a voulu ; il n'y a de force que par Allah, 18:39). Une nuit suffit pour que tout soit détruit.
 
-Le Coran prolonge le récit par une parabole : la vie de ce monde est comme une pluie qui fait pousser des plantes, qui deviennent ensuite des brindilles dispersées par le vent (18:45). Puis : *"Les biens et les enfants sont l'ornement de la vie de ce monde, mais les bonnes œuvres qui durent ont auprès de ton Seigneur une meilleure récompense."* (18:46) Notre article sur [les Amthal du Coran](/conseils/amthal-paraboles-coran-pedagogie-divine) revient sur cette pédagogie par l'image.
+Le Coran prolonge le récit par une parabole : la vie de ce monde est comme une pluie qui fait pousser des plantes, qui deviennent ensuite des brindilles dispersées par le vent (18:45). Puis : *"Les biens et les enfants sont l'ornement de la vie de ce monde, mais les bonnes œuvres qui durent ont auprès de ton Seigneur une meilleure récompense."* (18:46) Notre article sur [les Amthal du Coran](/articles/amthal-paraboles-coran-pedagogie-divine) revient sur cette pédagogie par l'image.
 
 **La leçon** : la richesse n'est pas condamnée, mais l'illusion qu'elle nous appartient l'est. Tout ce qu'on possède vient d'Allah.
 
@@ -11762,7 +11762,7 @@ Selon un hadith authentique, Moussa (عليه السلام) fut un jour interrog
 
 Le voyage met sa patience à l'épreuve : une barque endommagée, un jeune garçon tué, un mur relevé gratuitement dans un village qui leur avait refusé l'hospitalité. Chaque fois, Moussa proteste. À la fin, Al-Khidr explique la sagesse cachée de chaque acte et conclut : *"Je ne l'ai pas fait de mon propre chef."* (18:82)
 
-**La leçon** : le savoir humain est limité, même celui d'un prophète. Ce qui semble injuste ou absurde peut cacher une sagesse qu'on ne perçoit pas encore. C'est la base de l'humilité intellectuelle et de la confiance en Allah face aux épreuves, comme nous l'expliquons dans notre article sur [le Qadar](/conseils/destin-qadar-pour-les-nuls).
+**La leçon** : le savoir humain est limité, même celui d'un prophète. Ce qui semble injuste ou absurde peut cacher une sagesse qu'on ne perçoit pas encore. C'est la base de l'humilité intellectuelle et de la confiance en Allah face aux épreuves, comme nous l'expliquons dans notre article sur [le Qadar](/articles/destin-qadar-pour-les-nuls).
 
 ### 4. L'épreuve du pouvoir : Dhul-Qarnayn (18:83-98)
 
@@ -11779,7 +11779,7 @@ Pourquoi le Prophète ﷺ a-t-il précisément associé cette sourate à la prot
 - **Le savoir et les apparences** : *"Il aura avec lui de l'eau et du feu. Ce que les gens verront comme du feu est une eau fraîche, et ce qu'ils verront comme de l'eau est un feu qui brûle."* (Sahih al-Bukhari, n°3450 ; Sahih Muslim, n°2934) Comme dans le récit de Moussa et Al-Khidr, les apparences trompent.
 - **Le pouvoir** : *"Il n'y aura aucune ville où le Dajjal n'entrera pas, sauf La Mecque et Médine."* (Sahih al-Bukhari, n°1881)
 
-Lire Al-Kahf chaque semaine, c'est donc s'entraîner, dans les petites épreuves de la vie quotidienne, à résister à celles qui viendront avec une force bien plus grande. Notre article sur [les signes de la fin des temps](/conseils/signes-fin-des-temps-hadith-jibril-eschatologie) détaille ces descriptions.
+Lire Al-Kahf chaque semaine, c'est donc s'entraîner, dans les petites épreuves de la vie quotidienne, à résister à celles qui viendront avec une force bien plus grande. Notre article sur [les signes de la fin des temps](/articles/signes-fin-des-temps-hadith-jibril-eschatologie) détaille ces descriptions.
 
 ## Les derniers versets : la clé de tout
 
@@ -11787,7 +11787,7 @@ La sourate se termine par un avertissement saisissant : *"Ceux dont l'effort s'e
 
 *"Quiconque espère rencontrer son Seigneur, qu'il fasse de bonnes œuvres et qu'il n'associe personne dans l'adoration de son Seigneur."* (18:110)
 
-Deux conditions : une bonne action, et une intention sincère tournée vers Allah seul. On retrouve là exactement le thème de notre article sur [la Niyya](/conseils/niyya-intention-transformer-quotidien-adoration). Face à toutes les épreuves décrites dans la sourate, la protection finale tient en ces deux mots : agir bien, et agir pour Allah.
+Deux conditions : une bonne action, et une intention sincère tournée vers Allah seul. On retrouve là exactement le thème de notre article sur [la Niyya](/articles/niyya-intention-transformer-quotidien-adoration). Face à toutes les épreuves décrites dans la sourate, la protection finale tient en ces deux mots : agir bien, et agir pour Allah.
 
 ## Conseils pratiques pour la lecture du vendredi
 
@@ -11811,7 +11811,7 @@ Sourate Al-Kahf n'est pas une simple lecture de routine du vendredi. C'est un re
 - **Sahih al-Bukhari**, n°3450 ; **Sahih Muslim**, n°2934 — l'eau et le feu du Dajjal.
 - **Sahih al-Bukhari**, n°1881 — le Dajjal entrera dans toutes les villes sauf La Mecque et Médine.
 - **Ibn Kathir**, *Tafsir al-Qur'an al-'Azim*, introduction de sourate Al-Kahf (récit d'Ibn Ishaq sur les trois questions).
-- En complément : nos articles [*"Les Amthal du Coran"*](/conseils/amthal-paraboles-coran-pedagogie-divine), [*"Les Signes de la Fin des Temps"*](/conseils/signes-fin-des-temps-hadith-jibril-eschatologie) et [*"La Niyya : ce qui transforme un geste ordinaire en adoration"*](/conseils/niyya-intention-transformer-quotidien-adoration).
+- En complément : nos articles [*"Les Amthal du Coran"*](/articles/amthal-paraboles-coran-pedagogie-divine), [*"Les Signes de la Fin des Temps"*](/articles/signes-fin-des-temps-hadith-jibril-eschatologie) et [*"La Niyya : ce qui transforme un geste ordinaire en adoration"*](/articles/niyya-intention-transformer-quotidien-adoration).
 `
     },
     {
@@ -11885,7 +11885,7 @@ C'est ici que le récit devient profondément personnel. Al-Ghazali enseigne alo
 
 Il décrit alors **près de six mois d'hésitation**, à partir du mois de Rajab de l'an 488 H. Chaque matin il se décidait à partir, et chaque soir le désir de rester l'emportait. Puis la crise devient physique : sa langue se bloque au point qu'il ne peut plus enseigner, il perd l'appétit, et les médecins concluent que le mal vient du cœur et qu'aucun remède ne peut le soigner. Il dit s'être alors réfugié auprès d'Allah, comme celui qui n'a plus aucune solution, et qu'Allah lui a facilité le renoncement.
 
-On retrouve là une idée qu'il développera longuement dans l'*Ihya'* : la plus belle des actions peut être vidée de sa valeur par une intention corrompue. Notre article sur [le Riya'](/conseils/riya-ostentation-ennemi-invisible) revient sur ce danger.
+On retrouve là une idée qu'il développera longuement dans l'*Ihya'* : la plus belle des actions peut être vidée de sa valeur par une intention corrompue. Notre article sur [le Riya'](/articles/riya-ostentation-ennemi-invisible) revient sur ce danger.
 
 ---
 
@@ -11901,9 +11901,9 @@ Puis, à la demande du pouvoir et sur le conseil d'hommes de cœur, il reprend l
 
 ## 7. Ce que ce livre nous dit aujourd'hui
 
-- **Le doute n'est pas forcément une fin.** Al-Ghazali en parle comme d'une maladie traversée, et montre qu'on peut en sortir avec une foi plus solide qu'avant. Notre article sur [la baisse de foi](/conseils/baisse-de-foi-comment-la-surmonter) aborde ce sujet sous un angle pratique.
+- **Le doute n'est pas forcément une fin.** Al-Ghazali en parle comme d'une maladie traversée, et montre qu'on peut en sortir avec une foi plus solide qu'avant. Notre article sur [la baisse de foi](/articles/baisse-de-foi-comment-la-surmonter) aborde ce sujet sous un angle pratique.
 - **La sincérité se vérifie aussi chez les savants.** L'homme le plus admiré de son époque s'est demandé pour qui il travaillait vraiment, et la réponse ne lui a pas plu.
-- **La science ne suffit pas sans pratique.** Sa conclusion sur les soufis rejoint le message de sa [*Lettre au disciple*](/conseils/ghazali-lettre-disciple-science-action) : savoir ce qu'est l'humilité ne rend pas humble.
+- **La science ne suffit pas sans pratique.** Sa conclusion sur les soufis rejoint le message de sa [*Lettre au disciple*](/articles/ghazali-lettre-disciple-science-action) : savoir ce qu'est l'humilité ne rend pas humble.
 
 ---
 
@@ -11919,7 +11919,7 @@ Puis, à la demande du pouvoir et sur le conseil d'hommes de cœur, il reprend l
 - **Sahih al-Bukhari**, n°1385 ; **Sahih Muslim**, n°2658 : tout enfant naît selon la Fitra.
 - **Sunan Abi Dawud**, n°4291 : le renouveau de la religion à la tête de chaque siècle.
 - **Coran**, Sourate Al-An'am, 6:125.
-- En complément : nos articles [*"Ihya' Al-Ghazali (1/4) : Les Secrets des Adorations"*](/conseils/ghazali-ihya-quart-adorations), [*"L'Alchimie du Bonheur"*](/conseils/ghazali-alchimie-bonheur-connaissance-soi) et [*"La Lettre au disciple"*](/conseils/ghazali-lettre-disciple-science-action).
+- En complément : nos articles [*"Ihya' Al-Ghazali (1/4) : Les Secrets des Adorations"*](/articles/ghazali-ihya-quart-adorations), [*"L'Alchimie du Bonheur"*](/articles/ghazali-alchimie-bonheur-connaissance-soi) et [*"La Lettre au disciple"*](/articles/ghazali-lettre-disciple-science-action).
 `
     },
     {
@@ -11941,9 +11941,9 @@ La réponse d'**Ibn Qayyim al-Jawziyya** dépasse largement le cadre d'une simpl
 
 ## 1. Qui était Ibn al-Qayyim ?
 
-**Muhammad ibn Abi Bakr**, né en 691 H (1292) et mort en 751 H (1350) à Damas, doit son surnom à son père, qui était le responsable (*Qayyim*) de l'école Al-Jawziyya de la ville. Il fut le disciple le plus proche d'**Ibn Taymiyya**, dont il partagea l'emprisonnement à la citadelle de Damas, et ne fut libéré qu'après la mort de son maître. Notre article sur [les lettres de prison d'Ibn Taymiyya](/conseils/ibn-taymiyyah-lettres-prison-jannati-fi-sadri) évoque cette période.
+**Muhammad ibn Abi Bakr**, né en 691 H (1292) et mort en 751 H (1350) à Damas, doit son surnom à son père, qui était le responsable (*Qayyim*) de l'école Al-Jawziyya de la ville. Il fut le disciple le plus proche d'**Ibn Taymiyya**, dont il partagea l'emprisonnement à la citadelle de Damas, et ne fut libéré qu'après la mort de son maître. Notre article sur [les lettres de prison d'Ibn Taymiyya](/articles/ibn-taymiyyah-lettres-prison-jannati-fi-sadri) évoque cette période.
 
-Auteur prolifique (*Zad al-Ma'ad*, *Madarij as-Salikin*, *I'lam al-Muwaqqi'in*…), il est connu pour son analyse fine des états du cœur, que l'on retrouve aussi dans notre article sur [les niveaux de la patience](/conseils/ibn-qayyim-niveaux-sabr).
+Auteur prolifique (*Zad al-Ma'ad*, *Madarij as-Salikin*, *I'lam al-Muwaqqi'in*…), il est connu pour son analyse fine des états du cœur, que l'on retrouve aussi dans notre article sur [les niveaux de la patience](/articles/ibn-qayyim-niveaux-sabr).
 
 ---
 
@@ -11963,7 +11963,7 @@ Il propose une image restée célèbre : les invocations et les formules de prot
 
 Il décrit aussi trois situations face à l'épreuve : soit l'invocation est plus forte que l'épreuve et la repousse ; soit elle est plus faible et l'épreuve l'emporte, tout en étant allégée ; soit elles sont de force égale et se combattent.
 
-Parmi les obstacles, il insiste sur l'impatience, en citant le hadith : *« L'invocation de l'un de vous est exaucée tant qu'il ne se précipite pas en disant : J'ai invoqué, mais je n'ai pas été exaucé. »* (Sahih al-Bukhari, n°6340 ; Sahih Muslim, n°2735) Notre article sur [les secrets de l'exaucement](/conseils/secrets-istijaba-invocation) prolonge ce point.
+Parmi les obstacles, il insiste sur l'impatience, en citant le hadith : *« L'invocation de l'un de vous est exaucée tant qu'il ne se précipite pas en disant : J'ai invoqué, mais je n'ai pas été exaucé. »* (Sahih al-Bukhari, n°6340 ; Sahih Muslim, n°2735) Notre article sur [les secrets de l'exaucement](/articles/secrets-istijaba-invocation) prolonge ce point.
 
 ---
 
@@ -11971,7 +11971,7 @@ Parmi les obstacles, il insiste sur l'impatience, en citant le hadith : *« L'in
 
 Avant de décrire les effets des péchés, Ibn al-Qayyim démonte un piège : celui qui continue à pécher en se disant « Allah est Pardonneur ». Il distingue l'**espoir** (*Raja'*) de l'**illusion** (*Ghurur*). L'espoir véritable s'accompagne d'efforts, comme le montre le verset : *« Ceux qui ont cru, émigré et lutté dans le sentier d'Allah, ceux-là espèrent la miséricorde d'Allah. »* (Sourate Al-Baqara, 2:218)
 
-Il rappelle aussi qu'Allah a réuni Son pardon et Son châtiment dans le même passage : *« Informe Mes serviteurs que c'est Moi le Pardonneur, le Miséricordieux, et que Mon châtiment est le châtiment douloureux. »* (Sourate Al-Hijr, 15:49-50) L'équilibre entre espoir et crainte est développé dans notre article sur [Ibn Rajab](/conseils/ibn-rajab-espoir-crainte-rajaa-khawf).
+Il rappelle aussi qu'Allah a réuni Son pardon et Son châtiment dans le même passage : *« Informe Mes serviteurs que c'est Moi le Pardonneur, le Miséricordieux, et que Mon châtiment est le châtiment douloureux. »* (Sourate Al-Hijr, 15:49-50) L'équilibre entre espoir et crainte est développé dans notre article sur [Ibn Rajab](/articles/ibn-rajab-espoir-crainte-rajaa-khawf).
 
 ---
 
@@ -12009,7 +12009,7 @@ Après le diagnostic, Ibn al-Qayyim explique que la plupart des péchés entrent
 
 1. **Les regards** (*Al-Lahazat*) : il considère le regard comme l'origine de la plupart des maux qui atteignent l'homme. Un regard fait naître une pensée, la pensée une réflexion, la réflexion un désir, le désir une résolution, puis vient l'acte.
 2. **Les pensées** (*Al-Khatarat*) : c'est là que tout commence. Il explique qu'il est plus facile de repousser une pensée qu'une réflexion installée, plus facile de repousser une réflexion qu'un désir, et plus facile de repousser un désir qu'une résolution. Le combat se gagne donc au début.
-3. **Les paroles** (*Al-Lafazat*) : garder sa langue de ce qui n'apporte aucun bien. Notre article sur [la médisance](/conseils/ghiba-medisance-poison-bonnes-actions) en montre les dangers.
+3. **Les paroles** (*Al-Lafazat*) : garder sa langue de ce qui n'apporte aucun bien. Notre article sur [la médisance](/articles/ghiba-medisance-poison-bonnes-actions) en montre les dangers.
 4. **Les pas** (*Al-Khutuwat*) : ne se rendre que là où l'on espère une récompense.
 
 Ce découpage est sans doute l'apport le plus pratique du livre : au lieu de lutter contre le péché au moment où il est déjà là, Ibn al-Qayyim invite à surveiller les entrées.
@@ -12018,9 +12018,9 @@ Ce découpage est sans doute l'apport le plus pratique du livre : au lieu de lut
 
 ## 7. Remplir le cœur d'un amour plus grand
 
-La dernière grande partie du livre traite de l'amour passionné (*'Ishq*), qu'Ibn al-Qayyim analyse longuement comme l'une des maladies les plus redoutables du cœur. Sa conclusion : un cœur ne se vide pas d'un attachement nuisible en restant vide. Il faut le remplir d'un amour plus grand, l'amour d'Allah, qui seul peut le combler. Notre article sur [la Mahabba](/conseils/mahabba-amour-allah-plus-haute-station) est consacré à ce thème.
+La dernière grande partie du livre traite de l'amour passionné (*'Ishq*), qu'Ibn al-Qayyim analyse longuement comme l'une des maladies les plus redoutables du cœur. Sa conclusion : un cœur ne se vide pas d'un attachement nuisible en restant vide. Il faut le remplir d'un amour plus grand, l'amour d'Allah, qui seul peut le combler. Notre article sur [la Mahabba](/articles/mahabba-amour-allah-plus-haute-station) est consacré à ce thème.
 
-Et pour celui qui est déjà tombé, la porte reste ouverte : *« Dis : Ô Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d'Allah. Allah pardonne tous les péchés. »* (Sourate Az-Zumar, 39:53) Voir notre article sur [la Tawba](/conseils/tawba-repentir-porte-toujours-ouverte).
+Et pour celui qui est déjà tombé, la porte reste ouverte : *« Dis : Ô Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d'Allah. Allah pardonne tous les péchés. »* (Sourate Az-Zumar, 39:53) Voir notre article sur [la Tawba](/articles/tawba-repentir-porte-toujours-ouverte).
 
 ---
 
@@ -12038,7 +12038,7 @@ Et pour celui qui est déjà tombé, la porte reste ouverte : *« Dis : Ô Mes s
 - **Jami' at-Tirmidhi**, n°3334 : le point noir sur le cœur.
 - **Sahih al-Bukhari**, n°6120 : « Si tu n'as pas de pudeur… ».
 - **Coran** : 2:218 ; 15:49-50 ; 17:82 ; 30:41 ; 39:53 ; 59:19 ; 83:14.
-- En complément : nos articles [*"La Tawba : La Porte Qui Ne Se Ferme Jamais"*](/conseils/tawba-repentir-porte-toujours-ouverte), [*"La puissance de l'Istighfar"*](/conseils/puissance-istighfar-debloquer-destin) et [*"Al-Munqidh min ad-Dalal"*](/conseils/ghazali-munqidh-crise-doute-delivrance).
+- En complément : nos articles [*"La Tawba : La Porte Qui Ne Se Ferme Jamais"*](/articles/tawba-repentir-porte-toujours-ouverte), [*"La puissance de l'Istighfar"*](/articles/puissance-istighfar-debloquer-destin) et [*"Al-Munqidh min ad-Dalal"*](/articles/ghazali-munqidh-crise-doute-delivrance).
 `
     },
     {
@@ -12058,7 +12058,7 @@ Le titre dit tout : *Sayd al-Khatir* signifie « la capture de la pensée ». Il
 
 ## 1. Qui était Ibn al-Jawzi ?
 
-**Abu al-Faraj 'Abd ar-Rahman Ibn al-Jawzi** naît à Bagdad vers 510 H et y meurt en 597 H (1201). Juriste hanbalite, spécialiste du hadith, historien et surtout prédicateur, il compte parmi les auteurs les plus féconds de l'histoire de l'Islam. On lui doit notamment *Talbis Iblis* (« Les ruses d'Iblis »), *Sifat as-Safwa* (biographies de pieux), *Al-Muntazam* (une grande chronique historique) et *Al-Mawdu'at*, un recueil consacré aux hadiths inventés, sujet que nous abordons dans notre article sur [les hadiths inauthentiques](/conseils/hadiths-populaires-inauthentiques-verifier-source).
+**Abu al-Faraj 'Abd ar-Rahman Ibn al-Jawzi** naît à Bagdad vers 510 H et y meurt en 597 H (1201). Juriste hanbalite, spécialiste du hadith, historien et surtout prédicateur, il compte parmi les auteurs les plus féconds de l'histoire de l'Islam. On lui doit notamment *Talbis Iblis* (« Les ruses d'Iblis »), *Sifat as-Safwa* (biographies de pieux), *Al-Muntazam* (une grande chronique historique) et *Al-Mawdu'at*, un recueil consacré aux hadiths inventés, sujet que nous abordons dans notre article sur [les hadiths inauthentiques](/articles/hadiths-populaires-inauthentiques-verifier-source).
 
 Orphelin de père très jeune, il est confié à son oncle maternel, Ibn Nasir, qui le forme au hadith. À la fin de sa vie, il connaît plusieurs années d'exil à Wasit avant de revenir à Bagdad.
 
@@ -12070,7 +12070,7 @@ Ibn al-Jawzi s'en explique dès l'introduction (selon le sens) : les pensées su
 
 L'idée rejoint une parole célèbre des savants : la science est un gibier, et l'écriture est la corde qui l'attache. Le titre *Sayd* (« chasse », « capture ») fait directement écho à cette image.
 
-Pour le lecteur d'aujourd'hui, c'est une invitation simple : noter ce qu'on comprend en lisant le Coran ou un livre utile, plutôt que de laisser ces moments de clarté s'évaporer. Notre article sur [le Tadabbur](/conseils/art-du-tadabbur) propose une méthode pour cela.
+Pour le lecteur d'aujourd'hui, c'est une invitation simple : noter ce qu'on comprend en lisant le Coran ou un livre utile, plutôt que de laisser ces moments de clarté s'évaporer. Notre article sur [le Tadabbur](/articles/art-du-tadabbur) propose une méthode pour cela.
 
 ---
 
@@ -12086,7 +12086,7 @@ Il rappelle ce souvenir non pas pour se plaindre, mais pour montrer que la douce
 
 Ibn al-Jawzi décrit sa passion de la lecture avec des mots que beaucoup de lecteurs reconnaîtront. Il affirme (selon le sens) que lorsqu'il tombe sur un livre qu'il n'a jamais vu, c'est comme s'il avait trouvé un trésor. Il ajoute que s'il disait avoir lu vingt mille volumes, ce serait en dessous de la réalité, et qu'il se considérait pourtant toujours comme un étudiant.
 
-Mais il ne fait pas de la lecture une fin en soi. Il rappelle à plusieurs reprises que la science doit produire l'action et la crainte d'Allah, un thème que l'on retrouve chez Al-Ghazali dans sa [*Lettre au disciple*](/conseils/ghazali-lettre-disciple-science-action).
+Mais il ne fait pas de la lecture une fin en soi. Il rappelle à plusieurs reprises que la science doit produire l'action et la crainte d'Allah, un thème que l'on retrouve chez Al-Ghazali dans sa [*Lettre au disciple*](/articles/ghazali-lettre-disciple-science-action).
 
 ---
 
@@ -12096,7 +12096,7 @@ C'est l'un des thèmes les plus marquants du livre. Ibn al-Jawzi écrit (selon l
 
 Il observe avec étonnement la manière dont la plupart des gens « tuent » le temps : les longues soirées en conversations inutiles, les journées passées dans la flânerie ou dans les marchés. Il raconte qu'il souffrait des visiteurs qui venaient chez lui sans but et s'attardaient. Les éconduire aurait été blessant, les écouter faisait perdre son temps. Sa solution : il réservait pour ces visites des tâches qui ne demandent pas de concentration, comme **couper le papier, tailler les calames et relier les cahiers**. Ainsi, il restait courtois sans perdre son temps.
 
-Cette réflexion fait écho au hadith : *« Deux bienfaits dont beaucoup de gens sont lésés : la santé et le temps libre. »* (Sahih al-Bukhari, n°6412) Nos articles sur [la baraka du temps](/conseils/baraka-temps-organisation) et [le minimalisme numérique](/conseils/minimalisme-numerique-foi-attention) prolongent cette réflexion pour notre époque.
+Cette réflexion fait écho au hadith : *« Deux bienfaits dont beaucoup de gens sont lésés : la santé et le temps libre. »* (Sahih al-Bukhari, n°6412) Nos articles sur [la baraka du temps](/articles/baraka-temps-organisation) et [le minimalisme numérique](/articles/minimalisme-numerique-foi-attention) prolongent cette réflexion pour notre époque.
 
 ---
 
@@ -12104,7 +12104,7 @@ Cette réflexion fait écho au hadith : *« Deux bienfaits dont beaucoup de gens
 
 Ibn al-Jawzi revient souvent sur le lien entre la vie cachée et la vie publique. Il exprime l'idée (selon le sens) que la conduite dans la solitude a des effets qui finissent par apparaître en public : celui qui soigne sa relation avec Allah quand personne ne le voit, Allah fait apparaître ce bien sur lui ; celui qui se cache pour désobéir verra tôt ou tard cela se refléter dans son état.
 
-C'est un rappel de ce que nos articles sur [la Muhasaba](/conseils/muhasaba-bilan-ame-al-muhasibi) et [la Niyya](/conseils/niyya-intention-transformer-quotidien-adoration) développent : la sincérité se construit d'abord dans ce que personne ne voit.
+C'est un rappel de ce que nos articles sur [la Muhasaba](/articles/muhasaba-bilan-ame-al-muhasibi) et [la Niyya](/articles/niyya-intention-transformer-quotidien-adoration) développent : la sincérité se construit d'abord dans ce que personne ne voit.
 
 ---
 
@@ -12114,7 +12114,7 @@ L'un des passages les plus touchants est un aveu de détresse. Ibn al-Jawzi raco
 
 Il comprit, dit-il, que la Taqwa est la cause de la sortie de toute détresse. Il se mit à la pratiquer, et l'issue vint.
 
-Le passage est intéressant parce qu'il ne vient pas d'un sermon adressé aux autres, mais d'un homme qui se parle à lui-même. Notre article sur [le Tawakkul](/conseils/tawakkul-lacher-prise) aborde ce même équilibre entre effort et confiance.
+Le passage est intéressant parce qu'il ne vient pas d'un sermon adressé aux autres, mais d'un homme qui se parle à lui-même. Notre article sur [le Tawakkul](/articles/tawakkul-lacher-prise) aborde ce même équilibre entre effort et confiance.
 
 ---
 
@@ -12137,7 +12137,7 @@ Cette exigence d'équilibre traverse toute son œuvre, et notamment *Talbis Ibli
 - **Ibn al-Jawzi**, *Talbis Iblis* ; *Al-Mawdu'at*.
 - **Sahih al-Bukhari**, n°6412 : la santé et le temps libre.
 - **Coran**, Sourate At-Talaq, 65:2-3.
-- En complément : nos articles [*"Al-Munqidh min ad-Dalal"*](/conseils/ghazali-munqidh-crise-doute-delivrance), [*"Ad-Da' wa ad-Dawa' : le remède aux péchés"*](/conseils/ibn-qayyim-ad-da-wa-ad-dawa-remede-peches) et [*"La Baraka du temps"*](/conseils/baraka-temps-organisation).
+- En complément : nos articles [*"Al-Munqidh min ad-Dalal"*](/articles/ghazali-munqidh-crise-doute-delivrance), [*"Ad-Da' wa ad-Dawa' : le remède aux péchés"*](/articles/ibn-qayyim-ad-da-wa-ad-dawa-remede-peches) et [*"La Baraka du temps"*](/articles/baraka-temps-organisation).
 `
     },
     {
@@ -12208,7 +12208,7 @@ Les chiffres varient selon la manière de compter :
 
 ### L'organisation : 97 livres et des titres qui parlent
 
-Le *Sahih* est divisé en 97 « livres » (*kutub*), que suit notre section [Hadith](/hadith). Il s'ouvre sur le hadith de l'intention : *« Les actions ne valent que par les intentions »* (n°1), un thème développé dans notre article sur [la Niyya](/conseils/niyya-intention-transformer-quotidien-adoration). Il se clôt sur le hadith des deux paroles « légères sur la langue et lourdes dans la balance » : *Subhan Allah wa bi-hamdihi, Subhan Allah al-'Azim* (n°7563).
+Le *Sahih* est divisé en 97 « livres » (*kutub*), que suit notre section [Hadith](/hadith). Il s'ouvre sur le hadith de l'intention : *« Les actions ne valent que par les intentions »* (n°1), un thème développé dans notre article sur [la Niyya](/articles/niyya-intention-transformer-quotidien-adoration). Il se clôt sur le hadith des deux paroles « légères sur la langue et lourdes dans la balance » : *Subhan Allah wa bi-hamdihi, Subhan Allah al-'Azim* (n°7563).
 
 Les titres de chapitres (*tarajim*) sont souvent de véritables prises de position juridiques. Ibn Hajar écrit : « D'où la formule répandue chez plusieurs savants : la jurisprudence d'Al-Bukhari se trouve dans ses titres de chapitres. » Il ajoute qu'Al-Bukhari procède souvent ainsi lorsqu'il ne trouve pas, sur le sujet, de hadith qui remplisse ses conditions et dont le sens soit évident (*Hady as-Sari*, chap. 2).
 
@@ -12218,7 +12218,7 @@ Ibn as-Salah définit le hadith authentique comme celui dont la chaîne est cont
 
 Une exigence supplémentaire est souvent attribuée à Al-Bukhari. Dans l'introduction de son *Sahih*, Muslim rejette l'avis selon lequel il faudrait prouver que deux transmetteurs successifs se sont **rencontrés** au moins une fois, et se contente de leur contemporanéité avec la possibilité de la rencontre. Al-Qadi 'Iyad (m. 544 H) écrit que l'avis rejeté par Muslim est celui « des maîtres de cette science, 'Ali ibn al-Madini, Al-Bukhari et d'autres » (*Ikmal al-Mu'lim*, 1/163). Adh-Dhahabi l'attribue aussi à Al-Bukhari et à Ibn al-Madini, et le juge « le plus juste et le plus fort » (*Siyar*, 12/573) ; Ibn Hajar estime que la condition d'Al-Bukhari est « plus claire quant à la continuité » (*Hady as-Sari*, chap. 2).
 
-Cette attribution est toutefois contestée. Le chercheur contemporain **Hatim al-'Awni**, dans *Ijma' al-Muhaddithin 'ala 'Adam Ishtirat al-'Ilm bi-s-Sama'* (1421 H), défend la thèse inverse. Il consacre un chapitre aux preuves de « la fausseté de l'attribution à Al-Bukhari » de cette condition. Il y relève le silence complet des livres de hadith sur cette question entre Muslim et al-Qadi 'Iyad, et des textes où Al-Bukhari lui-même se contente de la contemporanéité (table des matières de l'ouvrage). Notre article sur [l'Isnad](/conseils/isnad-transmission-unique-islam) détaille ce système de transmission.
+Cette attribution est toutefois contestée. Le chercheur contemporain **Hatim al-'Awni**, dans *Ijma' al-Muhaddithin 'ala 'Adam Ishtirat al-'Ilm bi-s-Sama'* (1421 H), défend la thèse inverse. Il consacre un chapitre aux preuves de « la fausseté de l'attribution à Al-Bukhari » de cette condition. Il y relève le silence complet des livres de hadith sur cette question entre Muslim et al-Qadi 'Iyad, et des textes où Al-Bukhari lui-même se contente de la contemporanéité (table des matières de l'ouvrage). Notre article sur [l'Isnad](/articles/isnad-transmission-unique-islam) détaille ce système de transmission.
 
 ---
 
@@ -12266,7 +12266,7 @@ La critique la plus importante vient d'un des plus grands spécialistes du hadit
 
 Il faut comprendre la nature de ces critiques : elles visent surtout les chaînes, non le principe du livre (*Hady as-Sari*, chap. 8). Le débat s'est poursuivi après lui. **Abu Mas'ud ad-Dimashqi** (m. 401 H) a répondu aux objections d'ad-Daraqutni visant Muslim (*Kitab al-Ajwiba 'amma Ashkalahu ad-Daraqutni 'ala Sahih Muslim*). **Abu 'Ali al-Ghassani** a lui aussi relevé des défauts dans les deux recueils, dans la partie consacrée aux défauts cachés de son *Taqyid al-Muhmal* (*Hady as-Sari*, chap. 8).
 
-Ibn Hajar a consacré un chapitre de *Hady as-Sari* à répondre à ces critiques une par une. Il en réfute la plupart, mais il reconnaît que certaines réponses « ne tiennent pas » (*Hady as-Sari*, chap. 8), ce qui rejoint la réserve d'Ibn as-Salah mentionnée plus haut. Dans un autre chapitre, il examine les transmetteurs du *Sahih* critiqués par d'autres spécialistes. Il y distingue ceux qu'Al-Bukhari cite dans les hadiths de base de ceux qu'il ne cite qu'en appui d'autres chaînes. Quand un transmetteur est connu pour ses erreurs, il vérifie que d'autres ont rapporté le même hadith, de sorte que l'on s'appuie sur le hadith lui-même et non sur cette seule chaîne (*Hady as-Sari*, chap. 9). Notre article sur [Al-Jarh wa at-Ta'dil](/conseils/jarh-tadil-critique-transmetteurs-hadith) explique comment les transmetteurs étaient évalués.
+Ibn Hajar a consacré un chapitre de *Hady as-Sari* à répondre à ces critiques une par une. Il en réfute la plupart, mais il reconnaît que certaines réponses « ne tiennent pas » (*Hady as-Sari*, chap. 8), ce qui rejoint la réserve d'Ibn as-Salah mentionnée plus haut. Dans un autre chapitre, il examine les transmetteurs du *Sahih* critiqués par d'autres spécialistes. Il y distingue ceux qu'Al-Bukhari cite dans les hadiths de base de ceux qu'il ne cite qu'en appui d'autres chaînes. Quand un transmetteur est connu pour ses erreurs, il vérifie que d'autres ont rapporté le même hadith, de sorte que l'on s'appuie sur le hadith lui-même et non sur cette seule chaîne (*Hady as-Sari*, chap. 9). Notre article sur [Al-Jarh wa at-Ta'dil](/articles/jarh-tadil-critique-transmetteurs-hadith) explique comment les transmetteurs étaient évalués.
 
 ### Un cas d'école : les singes de 'Amr ibn Maymun
 
@@ -12279,7 +12279,7 @@ Ce passage est souvent cité pour discréditer le livre entier. Or les savants c
 
 ### Les objections des théologiens
 
-D'autres critiques sont venues des théologiens, au nom de la raison ou de l'infaillibilité des prophètes. L'exemple le plus connu est le hadith rapportant que le Prophète ﷺ fut atteint par la sorcellerie de Labid ibn al-A'sam, au point de croire avoir fait des choses qu'il n'avait pas faites (Sahih al-Bukhari, n°5763). Le juriste **al-Jassas** (m. 370 H) voyait dans ce genre de récits une invention destinée à confondre les miracles des prophètes avec la magie (*Ahkam al-Qur'an*, 1/59). Al-Mazari rapporte que « certains innovateurs » rejetaient ce hadith parce qu'il porterait atteinte à la crédibilité de la révélation. Il leur répond que la preuve de la véracité du Prophète ﷺ dans la transmission du message est établie, et que l'atteinte ne concernait que des affaires de ce monde, comme une maladie (cité par Ibn Hajar, *Fath al-Bari*, 10/225-226). Notre article sur [le Sihr](/conseils/sihr-sorcellerie-prophete-protection-islam) développe ce sujet.
+D'autres critiques sont venues des théologiens, au nom de la raison ou de l'infaillibilité des prophètes. L'exemple le plus connu est le hadith rapportant que le Prophète ﷺ fut atteint par la sorcellerie de Labid ibn al-A'sam, au point de croire avoir fait des choses qu'il n'avait pas faites (Sahih al-Bukhari, n°5763). Le juriste **al-Jassas** (m. 370 H) voyait dans ce genre de récits une invention destinée à confondre les miracles des prophètes avec la magie (*Ahkam al-Qur'an*, 1/59). Al-Mazari rapporte que « certains innovateurs » rejetaient ce hadith parce qu'il porterait atteinte à la crédibilité de la révélation. Il leur répond que la preuve de la véracité du Prophète ﷺ dans la transmission du message est établie, et que l'atteinte ne concernait que des affaires de ce monde, comme une maladie (cité par Ibn Hajar, *Fath al-Bari*, 10/225-226). Notre article sur [le Sihr](/articles/sihr-sorcellerie-prophete-protection-islam) développe ce sujet.
 
 ---
 
@@ -12367,7 +12367,7 @@ Ce parcours permet de dégager quelques principes, tous tirés des exemples et d
 
 Le *Sahih* d'Al-Bukhari est le fruit d'une vie entière. Un enfant de Boukhara, élevé par sa mère, devint le plus grand spécialiste du hadith de son temps. Il mourut à l'écart, à Khartank, après avoir refusé de porter la science aux portes d'un gouverneur. Son livre s'est imposé par l'examen de générations de savants, qui ont pesé chaque chaîne et discuté chaque passage douteux.
 
-Reconnaître que certains hadiths sont difficiles à lire aujourd'hui, ou que des savants ont émis des réserves sur certaines chaînes, n'enlève rien à la valeur du livre. C'est au contraire ce qu'ont fait les meilleurs connaisseurs du *Sahih*, de 'Aïsha à Ibn Hajar. Pour approfondir la manière d'évaluer un hadith, notre article sur [les hadiths populaires inauthentiques](/conseils/hadiths-populaires-inauthentiques-verifier-source) propose une méthode pratique.
+Reconnaître que certains hadiths sont difficiles à lire aujourd'hui, ou que des savants ont émis des réserves sur certaines chaînes, n'enlève rien à la valeur du livre. C'est au contraire ce qu'ont fait les meilleurs connaisseurs du *Sahih*, de 'Aïsha à Ibn Hajar. Pour approfondir la manière d'évaluer un hadith, notre article sur [les hadiths populaires inauthentiques](/articles/hadiths-populaires-inauthentiques-verifier-source) propose une méthode pratique.
 
 ---
 
@@ -12380,7 +12380,7 @@ Reconnaître que certains hadiths sont difficiles à lire aujourd'hui, ou que de
 - **Méthode, statut et critique classique** : Ibn as-Salah, *Muqaddima* (premier type) ; al-Qadi 'Iyad, *Ikmal al-Mu'lim*, 1/163 ; ad-Daraqutni, *Al-Ilzamat wa at-Tatabbu'* ; Ibn Hajar, *Hady as-Sari* (chap. 1, 2, 8, 9 et 10) et *Fath al-Bari* (1/405-406 ; 5/255 ; 6/299 ; 7/159-160 ; 8/128 ; 10/225-226 et 250-251 ; 12/267-268 ; 13/56) ; az-Zarkashi, *Al-Ijaba li-Irad ma Istadrakathu 'A'isha 'ala as-Sahaba* ; al-Humaydi, *Al-Jam' bayna as-Sahihayn* ; Abu Mas'ud ad-Dimashqi, *Kitab al-Ajwiba* ; Abu 'Ali al-Ghassani, *Taqyid al-Muhmal* ; Ibn Qutayba, *Ta'wil Mukhtalif al-Hadith*, p. 254-255 ; al-Jassas, *Ahkam al-Qur'an*, 1/59 ; an-Nawawi, *Al-Minhaj Sharh Sahih Muslim*, 9/205-206 ; Ibn Rushd, *Bidayat al-Mujtahid*, 2/343 ; Ibn al-'Arabi, *Ahkam al-Qur'an*, 3/481.
 - **Commentaires** : al-Khattabi, *A'lam al-Hadith* ; Ibn Hajar, *Fath al-Bari* ; al-'Ayni, *'Umdat al-Qari* ; al-Qastallani, *Irshad as-Sari*.
 - **Études et documents modernes** : I. Goldziher, *Muhammedanische Studien* (1889-1890) ; J. Schacht, *The Origins of Muhammadan Jurisprudence* (1950) ; M. M. al-A'zami, *Studies in Early Hadith Literature* et *On Schacht's Origins of Muhammadan Jurisprudence* (1985) ; H. Motzki, *Die Anfänge der islamischen Jurisprudenz* (1991 ; trad. anglaise *The Origins of Islamic Jurisprudence*, 2002) ; H. al-'Awni, *Ijma' al-Muhaddithin* (1421 H) ; J. Brown, *The Canonization of al-Bukhari and Muslim* (Brill, 2007) et *Misquoting Muhammad* (2014) ; Rashid Rida, *Al-Manar* ; Muhammad al-Ghazali, *As-Sunna an-Nabawiyya bayna Ahl al-Fiqh wa Ahl al-Hadith* (Dar ash-Shuruq, 1989) ; S. al-'Awda, *Hiwar hadi' ma'a ash-Shaykh al-Ghazali* ; T. J. al-'Alwani, *Apostasy in Islam* (IIIT, 2011) ; F. Mernissi, *Le Harem politique* ; M. Mellouki, compte rendu dans *Recherches féministes*, 4/2 (1991) ; R. Aylal, *Sahih al-Bukhari, fin d'une légende* (2017) ; *Telquel*, 14 mars 2018.
-- En complément : nos articles [*"Les 6 Livres Mères du Hadith"*](/conseils/les-6-livres-hadith-sunnisme), [*"L'Isnad"*](/conseils/isnad-transmission-unique-islam), [*"Al-Jarh wa at-Ta'dil"*](/conseils/jarh-tadil-critique-transmetteurs-hadith), [*"Les hadiths populaires inauthentiques"*](/conseils/hadiths-populaires-inauthentiques-verifier-source) et [*"L'imam Muslim et son Sahih"*](/conseils/imam-muslim-sahih-histoire-critiques).
+- En complément : nos articles [*"Les 6 Livres Mères du Hadith"*](/articles/les-6-livres-hadith-sunnisme), [*"L'Isnad"*](/articles/isnad-transmission-unique-islam), [*"Al-Jarh wa at-Ta'dil"*](/articles/jarh-tadil-critique-transmetteurs-hadith), [*"Les hadiths populaires inauthentiques"*](/articles/hadiths-populaires-inauthentiques-verifier-source) et [*"L'imam Muslim et son Sahih"*](/articles/imam-muslim-sahih-histoire-critiques).
 `
     },
     {
@@ -12396,7 +12396,7 @@ Reconnaître que certains hadiths sont difficiles à lire aujourd'hui, ou que de
 
 Après le *Sahih* d'Al-Bukhari, le livre de hadith le plus respecté chez les sunnites est celui de **Muslim ibn al-Hajjaj**. Les deux recueils sont si souvent cités ensemble (« rapporté par Bukhari et Muslim ») qu'on finit par les confondre. Ils ont pourtant chacun leur méthode, leur histoire et leurs critiques.
 
-Comme notre article sur [l'imam Al-Bukhari](/conseils/imam-bukhari-sahih-histoire-critiques), celui-ci retrace la vie de l'imam, la manière dont il a composé son livre, puis les critiques qu'il a reçues : celles des savants classiques, celles des chercheurs modernes, et celles qui visent des hadiths de Muslim régulièrement mis en avant en Occident pour attaquer l'Islam. Chaque affirmation renvoie à sa source.
+Comme notre article sur [l'imam Al-Bukhari](/articles/imam-bukhari-sahih-histoire-critiques), celui-ci retrace la vie de l'imam, la manière dont il a composé son livre, puis les critiques qu'il a reçues : celles des savants classiques, celles des chercheurs modernes, et celles qui visent des hadiths de Muslim régulièrement mis en avant en Occident pour attaquer l'Islam. Chaque affirmation renvoie à sa source.
 
 > **Note sur les références :** les numéros de hadiths de Muslim suivent la numérotation de Muhammad Fu'ad 'Abd al-Baqi, utilisée sur sunnah.com et dans notre section [Hadith](/hadith), qui va jusqu'au n°3033 ; les différentes chaînes d'un même texte y partagent le même numéro. Ceux de Bukhari suivent la numérotation du même éditeur. Pour le *Siyar A'lam an-Nubala'* d'adh-Dhahabi, les pages renvoient au volume 12 de l'édition reproduite sur islamweb.net. Pour *Al-Minhaj* d'an-Nawawi, elles renvoient à l'édition en 18 tomes de Dar Ihya' at-Turath al-'Arabi (Beyrouth, 2e éd., 1392 H).
 
@@ -12446,11 +12446,11 @@ Il y annonce un plan : d'abord les récits des transmetteurs « intègres et pr�
 
 Les savants ont débattu de la manière dont il a appliqué ce plan. Ibn 'Asakir et al-Hakim pensaient que Muslim était mort avant de pouvoir traiter les catégories suivantes ; al-Qadi 'Iyad leur a répondu que Muslim les avait bien intégrées. Adh-Dhahabi tranche à sa manière : Muslim a retenu la première catégorie, la deuxième presque entièrement, et quelques récits de la troisième uniquement en appui d'autres chaînes (*Siyar*, 12/573-576).
 
-C'est aussi dans cette introduction que Muslim expose sa position sur la continuité de la chaîne. Selon lui, si deux transmetteurs fiables ont vécu à la même époque et ont pu se rencontrer, le récit est accepté, même si l'on n'a aucune trace de leur rencontre. Il attaque vivement, sans le nommer, un savant de son temps qui exigeait cette preuve (*Muqaddima*). Adh-Dhahabi estime que la position visée est celle d'Al-Bukhari et d'Ibn al-Madini, et qu'elle est la plus juste (*Siyar*, 12/573). Ibn Hajar conclut de son côté que la condition d'Al-Bukhari est « plus claire quant à la continuité » (*Hady as-Sari*, chap. 2). Notre article sur [l'Isnad](/conseils/isnad-transmission-unique-islam) détaille ce système.
+C'est aussi dans cette introduction que Muslim expose sa position sur la continuité de la chaîne. Selon lui, si deux transmetteurs fiables ont vécu à la même époque et ont pu se rencontrer, le récit est accepté, même si l'on n'a aucune trace de leur rencontre. Il attaque vivement, sans le nommer, un savant de son temps qui exigeait cette preuve (*Muqaddima*). Adh-Dhahabi estime que la position visée est celle d'Al-Bukhari et d'Ibn al-Madini, et qu'elle est la plus juste (*Siyar*, 12/573). Ibn Hajar conclut de son côté que la condition d'Al-Bukhari est « plus claire quant à la continuité » (*Hady as-Sari*, chap. 2). Notre article sur [l'Isnad](/articles/isnad-transmission-unique-islam) détaille ce système.
 
 ### L'organisation : tout un hadith au même endroit
 
-Après l'introduction, le livre s'ouvre sur le **hadith de Jibril** (n°8), qui définit l'Islam, la foi et l'excellence, un hadith développé dans notre article sur [les signes de la fin des temps](/conseils/signes-fin-des-temps-hadith-jibril-eschatologie). Il se clôt sur le serment d'Abu Dharr que le verset *« Voici deux groupes adverses qui disputaient au sujet de leur Seigneur »* (Coran 22:19) a été révélé au sujet des combattants de Badr (n°3033).
+Après l'introduction, le livre s'ouvre sur le **hadith de Jibril** (n°8), qui définit l'Islam, la foi et l'excellence, un hadith développé dans notre article sur [les signes de la fin des temps](/articles/signes-fin-des-temps-hadith-jibril-eschatologie). Il se clôt sur le serment d'Abu Dharr que le verset *« Voici deux groupes adverses qui disputaient au sujet de leur Seigneur »* (Coran 22:19) a été révélé au sujet des combattants de Badr (n°3033).
 
 Ibn Hajar explique la grande différence avec Al-Bukhari. Celui-ci tirait des règles juridiques des hadiths pour en faire des titres de chapitres, ce qui l'obligeait à découper un même hadith entre plusieurs chapitres. Muslim, lui, **« a réuni toutes les chaînes d'un hadith en un seul endroit »** et s'en est tenu aux paroles du Prophète ﷺ, en ne citant que rarement celles des Compagnons (*Hady as-Sari*, chap. 2). Dans sa notice biographique, Ibn Hajar loue chez lui « la collecte des chaînes, la qualité de la présentation et le respect des mots tels qu'ils ont été transmis, sans découpage ni paraphrase » (*Tahdhib at-Tahdhib*).
 
@@ -12481,7 +12481,7 @@ Muslim avait conscience de la portée de son travail. Selon Makki ibn 'Abdan, il
 - **Ibn as-Salah** accepte cette préférence si elle signifie que le livre de Muslim ne mêle rien d'autre aux hadiths authentiques, contrairement aux titres de chapitres d'Al-Bukhari, mais la rejette si elle signifie que ses hadiths sont plus authentiques (*Muqaddima*, premier type). Ibn Hajar y voit une question de présentation : Muslim a composé son livre dans sa ville, avec ses notes sous la main et du vivant de beaucoup de ses maîtres. Il ajoute que beaucoup de savants du Maghreb s'appuyaient sur Muslim pour citer les textes complets des hadiths (*Hady as-Sari*, chap. 2) ;
 - La majorité place Al-Bukhari en premier. Ibn Hajar cite an-Nawawi : « La majorité s'accorde à dire que le *Sahih* d'Al-Bukhari est le plus authentique des deux et le plus riche en enseignements » (*Hady as-Sari*, chap. 2). Ad-Daraqutni allait jusqu'à dire : « Sans Al-Bukhari, Muslim ne serait ni allé ni venu » (*Siyar*, 12/570).
 
-Ibn 'Uqda, lui, reconnaissait à Muslim un avantage précis : il commettait rarement des erreurs dans l'analyse des défauts cachés, parce qu'il n'avait écrit que des hadiths munis de chaînes complètes, et non des paroles de Compagnons et de Successeurs ni des récits interrompus (*Siyar*, 12/565 ; voir aussi Ibn Hajar, *Tahdhib*). Pour l'histoire de la reconnaissance des deux livres, voir la partie 4 de notre article sur [Al-Bukhari](/conseils/imam-bukhari-sahih-histoire-critiques).
+Ibn 'Uqda, lui, reconnaissait à Muslim un avantage précis : il commettait rarement des erreurs dans l'analyse des défauts cachés, parce qu'il n'avait écrit que des hadiths munis de chaînes complètes, et non des paroles de Compagnons et de Successeurs ni des récits interrompus (*Siyar*, 12/565 ; voir aussi Ibn Hajar, *Tahdhib*). Pour l'histoire de la reconnaissance des deux livres, voir la partie 4 de notre article sur [Al-Bukhari](/articles/imam-bukhari-sahih-histoire-critiques).
 
 ---
 
@@ -12505,7 +12505,7 @@ Muslim répondit qu'il n'avait pris de ces transmetteurs que des récits déjà 
 
 **Abu al-Fadl ibn 'Ammar ash-Shahid** (m. 317 H) a consacré un ouvrage aux défauts cachés de trente-six hadiths de Muslim, *'Ilal al-Ahadith fi Kitab as-Sahih li-Muslim*. Un siècle plus tard, **ad-Daraqutni** (m. 385 H) relève dans *Al-Ilzamat wa at-Tatabbu'* des hadiths défectueux dans les deux *Sahih*. Selon le décompte d'Ibn Hajar, les critiques adressées aux deux livres visent 210 hadiths, dont moins de quatre-vingts dans Al-Bukhari, le reste dans Muslim ; il en conclut que le livre le moins critiqué est le plus solide (*Hady as-Sari*, chap. 2 et 8). **Abu Mas'ud ad-Dimashqi** (m. 401 H) a répondu aux objections d'ad-Daraqutni dans *Kitab al-Ajwiba 'amma Ashkalahu ad-Daraqutni 'ala Sahih Muslim*. An-Nawawi estimait qu'on avait répondu à ces critiques « ou à la plupart d'entre elles », ce qu'Ibn Hajar juge exact, tout en reconnaissant que certaines réponses ne tiennent pas (*Hady as-Sari*, chap. 8).
 
-Ibn Taymiyya résume ainsi la différence : dans la plupart des cas où l'on a contesté Al-Bukhari, c'est Al-Bukhari qui avait raison ; Muslim, en revanche, a été contesté sur plusieurs hadiths où c'est son contradicteur qui avait raison. Il cite les versions de la prière de l'éclipse avec trois ou quatre inclinaisons par unité, alors que le Prophète ﷺ n'a prié l'éclipse qu'une fois, avec deux inclinaisons (*Majmu' al-Fatawa*, vol. 1, « Qa'ida fi at-tawassul »). Notre article sur [Al-Jarh wa at-Ta'dil](/conseils/jarh-tadil-critique-transmetteurs-hadith) explique comment les transmetteurs étaient évalués.
+Ibn Taymiyya résume ainsi la différence : dans la plupart des cas où l'on a contesté Al-Bukhari, c'est Al-Bukhari qui avait raison ; Muslim, en revanche, a été contesté sur plusieurs hadiths où c'est son contradicteur qui avait raison. Il cite les versions de la prière de l'éclipse avec trois ou quatre inclinaisons par unité, alors que le Prophète ﷺ n'a prié l'éclipse qu'une fois, avec deux inclinaisons (*Majmu' al-Fatawa*, vol. 1, « Qa'ida fi at-tawassul »). Notre article sur [Al-Jarh wa at-Ta'dil](/articles/jarh-tadil-critique-transmetteurs-hadith) explique comment les transmetteurs étaient évalués.
 
 ### Un cas d'école : le hadith de la création en sept jours
 
@@ -12527,7 +12527,7 @@ L'exemple montre qu'un hadith du *Sahih* de Muslim peut être critiqué, mais pa
 
 ### Les orientalistes
 
-Les thèses de **Goldziher** et de **Schacht**, présentées dans notre article sur [Al-Bukhari](/conseils/imam-bukhari-sahih-histoire-critiques), visaient l'ensemble de la littérature du hadith. Pour Muslim, le chercheur néerlandais **G. H. A. Juynboll** a joué un rôle particulier. Il a traduit et annoté l'introduction du *Sahih* (« Muslim's introduction to his Ṣaḥīḥ », *Jerusalem Studies in Arabic and Islam*, vol. 5, 1984, p. 263 et suivantes). Il a aussi développé, notamment dans *Muslim Tradition: Studies in Chronology, Provenance and Authorship of Early Hadith*, la théorie du « lien commun » (*common link*) : lorsque toutes les chaînes d'un hadith convergent vers un même transmetteur, celui-ci en serait probablement l'auteur (voir la synthèse de ce débat dans la revue *Diroyah*, 2025).
+Les thèses de **Goldziher** et de **Schacht**, présentées dans notre article sur [Al-Bukhari](/articles/imam-bukhari-sahih-histoire-critiques), visaient l'ensemble de la littérature du hadith. Pour Muslim, le chercheur néerlandais **G. H. A. Juynboll** a joué un rôle particulier. Il a traduit et annoté l'introduction du *Sahih* (« Muslim's introduction to his Ṣaḥīḥ », *Jerusalem Studies in Arabic and Islam*, vol. 5, 1984, p. 263 et suivantes). Il a aussi développé, notamment dans *Muslim Tradition: Studies in Chronology, Provenance and Authorship of Early Hadith*, la théorie du « lien commun » (*common link*) : lorsque toutes les chaînes d'un hadith convergent vers un même transmetteur, celui-ci en serait probablement l'auteur (voir la synthèse de ce débat dans la revue *Diroyah*, 2025).
 
 **Harald Motzki** a contesté cette lecture. Pour lui, le « lien commun » est plutôt le premier à avoir rassemblé et enseigné systématiquement le hadith, et la datation doit s'appuyer sur l'étude conjointe des chaînes et des textes (« Dating Muslim Traditions: A Survey », *Arabica*, 52/2, 2005, p. 204-253). Du côté musulman, **Muhammad Mustafa al-A'zami** a édité le *Kitab at-Tamyiz* de Muslim, à la suite de son étude *Manhaj an-Naqd 'inda al-Muhaddithin*. Ce texte montre concrètement comment Muslim comparait les versions d'un hadith pour en repérer les erreurs.
 
@@ -12612,7 +12612,7 @@ Plusieurs hadiths de Muslim reviennent régulièrement dans les débats publics 
 
 **La critique :** ces fleuves ont des sources connues sur terre ; le hadith serait donc contraire à la géographie.
 
-**Les lectures :** an-Nawawi identifie d'abord les fleuves. Le Sayhan et le Jayhan sont deux fleuves du pays arménien, près de Massisa et d'Adana, à ne pas confondre avec le Syr-Daria et l'Amou-Daria. Puis il rapporte, d'après al-Qadi 'Iyad, deux interprétations. Selon la première, la foi s'est répandue dans les pays qu'ils arrosent, et les corps nourris de leur eau iront au Paradis. Selon la seconde, qu'an-Nawawi juge « la plus juste », le hadith doit être pris à la lettre : ces fleuves ont une origine dans le Paradis (*Al-Minhaj*, 17/175-176). Pour le hadith du soleil qui se prosterne sous le Trône, que Muslim rapporte aussi (n°159), voir notre article sur [Al-Bukhari](/conseils/imam-bukhari-sahih-histoire-critiques).
+**Les lectures :** an-Nawawi identifie d'abord les fleuves. Le Sayhan et le Jayhan sont deux fleuves du pays arménien, près de Massisa et d'Adana, à ne pas confondre avec le Syr-Daria et l'Amou-Daria. Puis il rapporte, d'après al-Qadi 'Iyad, deux interprétations. Selon la première, la foi s'est répandue dans les pays qu'ils arrosent, et les corps nourris de leur eau iront au Paradis. Selon la seconde, qu'an-Nawawi juge « la plus juste », le hadith doit être pris à la lettre : ces fleuves ont une origine dans le Paradis (*Al-Minhaj*, 17/175-176). Pour le hadith du soleil qui se prosterne sous le Trône, que Muslim rapporte aussi (n°159), voir notre article sur [Al-Bukhari](/articles/imam-bukhari-sahih-histoire-critiques).
 
 ---
 
@@ -12636,7 +12636,7 @@ Les exemples de cet article permettent de dégager quelques principes, tirés de
 
 Le *Sahih* de Muslim est l'œuvre d'un marchand d'étoffes de Nishapur, qui quitta publiquement le cours du plus grand savant de sa ville pour ne pas abandonner Al-Bukhari, avant de s'écarter lui aussi de son maître. Selon le récit d'al-Hakim, on disait qu'il était mort après une nuit passée à chercher un hadith. Son livre est réputé pour sa construction : chaque récit y est présenté avec toutes ses versions, et les différences de mots y sont notées une à une, comme le soulignent Ibn as-Salah et Ibn Hajar.
 
-Cette construction en fait aussi un livre honnête. Celui qui le lit en entier y trouve les objections de 'Aïsha et de 'Umar, les variantes et les contextes. Ceux qui l'attaquent citent souvent un hadith isolé, sans ses versions ni ses commentaires. Ceux qui le défendent gagnent, eux, à savoir que des savants l'ont discuté, parfois sévèrement, depuis Abu Zur'a jusqu'à Ibn Taymiyya. Pour apprendre à évaluer un hadith, notre article sur [les hadiths populaires inauthentiques](/conseils/hadiths-populaires-inauthentiques-verifier-source) propose une méthode pratique.
+Cette construction en fait aussi un livre honnête. Celui qui le lit en entier y trouve les objections de 'Aïsha et de 'Umar, les variantes et les contextes. Ceux qui l'attaquent citent souvent un hadith isolé, sans ses versions ni ses commentaires. Ceux qui le défendent gagnent, eux, à savoir que des savants l'ont discuté, parfois sévèrement, depuis Abu Zur'a jusqu'à Ibn Taymiyya. Pour apprendre à évaluer un hadith, notre article sur [les hadiths populaires inauthentiques](/articles/hadiths-populaires-inauthentiques-verifier-source) propose une méthode pratique.
 
 ---
 
@@ -12650,7 +12650,7 @@ Cette construction en fait aussi un livre honnête. Celui qui le lit en entier y
 - **Critique classique** : Ibn 'Ammar ash-Shahid, *'Ilal al-Ahadith fi Kitab as-Sahih li-Muslim* ; ad-Daraqutni, *Al-Ilzamat wa at-Tatabbu'* ; Abu Mas'ud ad-Dimashqi, *Kitab al-Ajwiba 'amma Ashkalahu ad-Daraqutni 'ala Sahih Muslim* ; Al-Bukhari, *At-Tarikh al-Kabir* (notice d'Ayyub ibn Khalid) ; Ibn Kathir, *Tafsir* (sur 2:29) ; Ibn Taymiyya, *Majmu' al-Fatawa*, vol. 1 et 18 ; al-Mu'allimi, *Al-Anwar al-Kashifa* ; as-Suyuti, *Masalik al-Hunafa' fi Walidayy al-Mustafa*.
 - **Commentaires** : al-Mazari, *Al-Mu'lim bi-Fawa'id Muslim* ; al-Qadi 'Iyad, *Ikmal al-Mu'lim* ; Abu al-'Abbas al-Qurtubi, *Al-Mufhim* (5/489) ; an-Nawawi, *Al-Minhaj Sharh Sahih Muslim* (3/78-79 ; 4/226-227 ; 10/34-35, 94-95 et 212 ; 11/92-93 et 188 ; 14/143-144 ; 16/62-63 ; 17/175-176 ; 18/44).
 - **Études et documents modernes** : G. H. A. Juynboll, « Muslim's introduction to his Ṣaḥīḥ translated and annotated », *Jerusalem Studies in Arabic and Islam*, vol. 5 (1984), p. 263 et suivantes, et *Muslim Tradition* ; H. Motzki, « Dating Muslim Traditions: A Survey », *Arabica*, 52/2 (2005), p. 204-253 ; M. M. al-A'zami, *Manhaj an-Naqd 'inda al-Muhaddithin, wa yalihi Kitab at-Tamyiz* ; M. Abu Shahba, *Difa' 'an as-Sunna wa Radd Shubah al-Mustashriqin* ; J. Brown, *Slavery and Islam* (Oneworld, 2019) ; *Lettre ouverte à Abu Bakr al-Baghdadi* (septembre 2014) ; Charte du Hamas (18 août 1988), article 7 (Avalon Project, université Yale) ; *Akhbarona*, 24 juin 2016 (al-Qaradawi sur Abu Zahra) ; *Ahram Online*, 29 décembre 2015, et *AsiaNews* (Islam al-Buhayri) ; *Masrawy*, 16 décembre 2016 (as-Suyuti).
-- En complément : nos articles [*"L'imam Al-Bukhari et son Sahih"*](/conseils/imam-bukhari-sahih-histoire-critiques), [*"Les 6 Livres Mères du Hadith"*](/conseils/les-6-livres-hadith-sunnisme), [*"L'Isnad"*](/conseils/isnad-transmission-unique-islam), [*"Al-Jarh wa at-Ta'dil"*](/conseils/jarh-tadil-critique-transmetteurs-hadith) et [*"Les signes de la fin des temps"*](/conseils/signes-fin-des-temps-hadith-jibril-eschatologie).
+- En complément : nos articles [*"L'imam Al-Bukhari et son Sahih"*](/articles/imam-bukhari-sahih-histoire-critiques), [*"Les 6 Livres Mères du Hadith"*](/articles/les-6-livres-hadith-sunnisme), [*"L'Isnad"*](/articles/isnad-transmission-unique-islam), [*"Al-Jarh wa at-Ta'dil"*](/articles/jarh-tadil-critique-transmetteurs-hadith) et [*"Les signes de la fin des temps"*](/articles/signes-fin-des-temps-hadith-jibril-eschatologie).
 `
     },
     {
@@ -12699,7 +12699,7 @@ Ibn Rajab al-Hanbali (m. 795 H) a consacré tout un livre aux saisons de l'adora
 
 Ibn Rajab compare aussi le jeûne de Sha'ban aux prières surérogatoires qui précèdent la prière obligatoire : elles préparent le cœur à ce qui va suivre. Selon lui, jeûner en Sha'ban est **un entraînement**, pour ne pas entrer dans Ramadan avec peine et contrainte, mais en y étant déjà habitué. Ce qui vaut pour le jeûne vaut pour la lecture : celui qui a lu le Coran pendant quarante jours n'entre pas en Ramadan en débutant.
 
-Pour la symbolique du nombre 40 dans le Coran et la Sunnah, voir notre article [*« Pourquoi le chiffre 40 revient partout dans l'Islam »*](/conseils/symbolique-chiffre-40-islam-defi-spirituel).
+Pour la symbolique du nombre 40 dans le Coran et la Sunnah, voir notre article [*« Pourquoi le chiffre 40 revient partout dans l'Islam »*](/articles/symbolique-chiffre-40-islam-defi-spirituel).
 
 ---
 
@@ -12785,7 +12785,7 @@ Voici les récits les plus répandus :
 | *« Rajab est le mois d'Allah, Sha'ban mon mois, et Ramadan le mois de ma communauté »* | **Inventé.** Classé parmi les faux hadiths par Ibn al-Jawzi (*Al-Mawdu'at*) et par Ibn Hajar. |
 | *« Au Paradis, il y a un fleuve appelé Rajab… »* | **Faible**, selon Ibn al-Jawzi et Ibn Hajar. |
 | La « prière des souhaits » (*Salat ar-Ragha'ib*), douze unités la nuit du premier vendredi de Rajab | **Hadith inventé**, et pratique qualifiée d'**innovation blâmable** (*bid'a munkara*) par an-Nawawi (*Sharh Sahih Muslim*, sous le n°1144). |
-| Le Voyage nocturne (*Isra' wal-Mi'raj*) aurait eu lieu le 27 Rajab | **Date non établie.** Les savants ont avancé plus d'une dizaine d'avis différents. Voir notre article sur [l'Isra' et le Mi'raj](/conseils/isra-miraj-voyage-nocturne-prophete). |
+| Le Voyage nocturne (*Isra' wal-Mi'raj*) aurait eu lieu le 27 Rajab | **Date non établie.** Les savants ont avancé plus d'une dizaine d'avis différents. Voir notre article sur [l'Isra' et le Mi'raj](/articles/isra-miraj-voyage-nocturne-prophete). |
 
 **Et l'invocation pour atteindre Ramadan ?** Demander à Allah de nous faire atteindre Ramadan est une très belle demande. Vous pouvez la formuler avec vos propres mots, dans la langue que vous voulez. Ce qu'il faut éviter, c'est d'attribuer au Prophète ﷺ une formule qu'il n'a pas dite de façon établie.
 
@@ -12797,7 +12797,7 @@ Deux hadiths sont souvent cités :
 
 Ce qui est certain : aucune prière spécifique n'a été établie pour cette nuit (la prière dite « des cent unités » est une innovation). Si vous priez déjà la nuit, rien n'empêche de le faire ce soir-là. Et si ce second hadith est authentique, il donne un conseil très concret : **purifier son cœur de la rancune** avant Ramadan.
 
-Pour reconnaître les récits douteux qui circulent toute l'année, voir notre article [*« Ces hadiths que tout le monde partage… et que le Prophète ﷺ n'a jamais dits »*](/conseils/hadiths-populaires-inauthentiques-verifier-source). La règle est simple : les textes authentiques suffisent, on n'a jamais besoin des récits faibles pour être motivé.
+Pour reconnaître les récits douteux qui circulent toute l'année, voir notre article [*« Ces hadiths que tout le monde partage… et que le Prophète ﷺ n'a jamais dits »*](/articles/hadiths-populaires-inauthentiques-verifier-source). La règle est simple : les textes authentiques suffisent, on n'a jamais besoin des récits faibles pour être motivé.
 
 ---
 
@@ -12810,9 +12810,9 @@ Le plan 40 jours de l'application découpe le Coran en 40 portions d'environ 15 
 C'est la phase des semailles. On ne lit pas encore le plan, on prépare le terrain.
 
 - **Rattrapez vos jours de jeûne** ou, au moins, fixez-les dans votre agenda.
-- **Choisissez votre créneau.** Le meilleur est souvent juste après la prière de l'aube (voir [*La routine du Fajr*](/conseils/routine-fajr-succes)). Chronométrez-vous sur 15 pages : selon votre aisance, comptez entre 30 minutes et une heure.
+- **Choisissez votre créneau.** Le meilleur est souvent juste après la prière de l'aube (voir [*La routine du Fajr*](/articles/routine-fajr-succes)). Chronométrez-vous sur 15 pages : selon votre aisance, comptez entre 30 minutes et une heure.
 - **Installez les invocations du matin et du soir** de la [Citadelle du Musulman](/hisn/27) : elles prennent dix minutes et donnent un cadre à la journée.
-- **Faites le ménage dans le cœur.** Rajab est un mois sacré : c'est le moment d'une vraie tawba et de l'[Istighfar](/hisn/129). Voir aussi [*La puissance de l'Istighfar*](/conseils/puissance-istighfar-debloquer-destin).
+- **Faites le ménage dans le cœur.** Rajab est un mois sacré : c'est le moment d'une vraie tawba et de l'[Istighfar](/hisn/129). Voir aussi [*La puissance de l'Istighfar*](/articles/puissance-istighfar-debloquer-destin).
 - **Créez votre compte et [rejoignez un groupe](/social)** pour suivre votre progression et lire à plusieurs. On abandonne beaucoup moins quand d'autres avancent avec nous.
 
 ### Semaine 1 : du 30 décembre au 5 janvier (Jours 1 à 7)
@@ -12835,9 +12835,9 @@ Sha'ban commence vers le 9 janvier. Le soir où le croissant est aperçu, dites 
 
 Au Jour 20, vous aurez lu la moitié du Coran. Faites le point :
 - **Si vous êtes en retard**, rattrapez par 2 ou 3 pages supplémentaires chaque jour, plutôt qu'en un seul bloc épuisant.
-- **Si vous mémorisez en parallèle**, c'est le moment de mettre en place une révision régulière, pour ne pas perdre ce que vous avez appris. Voir [*La Muraja'ah : l'art de ne pas oublier*](/conseils/murajaah-art-ne-pas-oublier).
+- **Si vous mémorisez en parallèle**, c'est le moment de mettre en place une révision régulière, pour ne pas perdre ce que vous avez appris. Voir [*La Muraja'ah : l'art de ne pas oublier*](/articles/murajaah-art-ne-pas-oublier).
 
-Le Jour 21 contient la sourate Al-Kahf. Si vous ne la lisez pas encore chaque vendredi, voir [notre article sur Al-Kahf](/conseils/sourate-al-kahf-vendredi-quatre-epreuves).
+Le Jour 21 contient la sourate Al-Kahf. Si vous ne la lisez pas encore chaque vendredi, voir [notre article sur Al-Kahf](/articles/sourate-al-kahf-vendredi-quatre-epreuves).
 
 ### Semaine 4 : du 20 au 26 janvier (Jours 22 à 28)
 
@@ -12853,7 +12853,7 @@ Le milieu de Sha'ban tombe en fin de semaine. Rappel de la section 3 : pas de pr
 
 C'est souvent la semaine la plus difficile : l'enthousiasme du départ est retombé et la ligne d'arrivée semble encore loin. Tenez bon, il ne reste que dix jours.
 
-Profitez-en pour **préparer Ramadan concrètement** : organiser les repas et les horaires de la famille, repérer la mosquée où vous prierez les Tarawih, préparer une liste d'invocations pour les dix dernières nuits (voir [*Laylat al-Qadr : guide complet*](/conseils/laylat-al-qadr-guide-spirituel-complet)).
+Profitez-en pour **préparer Ramadan concrètement** : organiser les repas et les horaires de la famille, repérer la mosquée où vous prierez les Tarawih, préparer une liste d'invocations pour les dix dernières nuits (voir [*Laylat al-Qadr : guide complet*](/articles/laylat-al-qadr-guide-spirituel-complet)).
 
 ### Semaine 6 : du 3 au 7 février (Jours 36 à 40)
 
@@ -12872,13 +12872,13 @@ Vous arrivez avec une lecture complète derrière vous et une habitude solide. D
 - **Une deuxième lecture complète**, à raison d'un Juz par jour. Chaque nuit de Ramadan, l'ange Jibril retrouvait le Prophète ﷺ et révisait avec lui le Coran (Bukhari 6), et l'année de sa mort, il le révisa avec lui deux fois (Bukhari 4998).
 - **Une lecture plus lente et méditée**, avec le tafsir, en vous arrêtant sur les passages qui vous ont marqué pendant les 40 jours.
 
-Pour le sens profond du jeûne lui-même, voir [*L'importance du jeûne*](/conseils/importance-jeune-ramadan-maitrise-de-soi).
+Pour le sens profond du jeûne lui-même, voir [*L'importance du jeûne*](/articles/importance-jeune-ramadan-maitrise-de-soi).
 
 ---
 
 ## Et si j'ai manqué le départ ?
 
-Commencez quand même. Si vous démarrez avec deux semaines de retard, vous finirez pendant les premiers jours de Ramadan, ce qui reste bien plus confortable que de partir de zéro le premier soir. Et si vous ratez un jour en route, ne recommencez pas tout : reprenez simplement là où vous en étiez. Voir [*Réussir son défi des 40 jours*](/conseils/reussir-defi-40-jours).
+Commencez quand même. Si vous démarrez avec deux semaines de retard, vous finirez pendant les premiers jours de Ramadan, ce qui reste bien plus confortable que de partir de zéro le premier soir. Et si vous ratez un jour en route, ne recommencez pas tout : reprenez simplement là où vous en étiez. Voir [*Réussir son défi des 40 jours*](/articles/reussir-defi-40-jours).
 
 ---
 
@@ -12898,7 +12898,7 @@ Commencez quand même. Si vous démarrez avec deux semaines de retard, vous fini
 - **Coran :** sourate At-Tawba, verset 36.
 - **Hadiths :** Al-Bukhari n°6, 1914, 1950, 1969, 1970, 1981, 3197, 4998 ; Muslim n°721, 1082, 1144, 1146, 1156, 1157, 1679 ; an-Nasa'i n°2357 ; Abu Dawud n°2337 ; at-Tirmidhi n°736 et 738 ; Ibn Majah n°1388 et 1390. Numérotation de sunnah.com.
 - **Ouvrages :** Ibn Rajab al-Hanbali, *Lata'if al-Ma'arif* (chapitres sur Rajab et Sha'ban) ; Ibn Hajar al-'Asqalani, *Tabyin al-'Ajab bima warada fi fadl Rajab* ; Ibn al-Jawzi, *Al-Mawdu'at* ; an-Nawawi, *Al-Minhaj Sharh Sahih Muslim* ; Ibn Kathir, *Tafsir al-Qur'an al-'Azim* (9:36) ; al-Albani, *Silsilat al-Ahadith as-Sahiha* (n°1144).
-- **Pour aller plus loin :** [*Le Plan 40 Jours : architecture d'une transformation*](/conseils/plan-40-jours-transformation), [*Ibn Rajab : l'équilibre entre l'espoir et la crainte*](/conseils/ibn-rajab-espoir-crainte-rajaa-khawf).
+- **Pour aller plus loin :** [*Le Plan 40 Jours : architecture d'une transformation*](/articles/plan-40-jours-transformation), [*Ibn Rajab : l'équilibre entre l'espoir et la crainte*](/articles/ibn-rajab-espoir-crainte-rajaa-khawf).
 `
     },
     {
@@ -12946,7 +12946,7 @@ La prière funéraire est une vraie prière, avec des conditions proches des aut
 - **Couvrir sa 'awra**, comme pour toute prière.
 - **Se tourner vers la qibla.**
 - **Avoir l'intention** (*niyya*) dans le cœur, sans la prononcer : prier pour ce défunt.
-- **Le défunt est présent**, lavé et enveloppé dans son linceul, **placé devant l'assemblée**. Voir l'article [*Les carrés musulmans en France*](/conseils/carres-musulmans-droit-funeraire-france) pour la toilette, le linceul et les aspects pratiques en France.
+- **Le défunt est présent**, lavé et enveloppé dans son linceul, **placé devant l'assemblée**. Voir l'article [*Les carrés musulmans en France*](/articles/carres-musulmans-droit-funeraire-france) pour la toilette, le linceul et les aspects pratiques en France.
 
 **Où prier ?** Dans la mosquée ou sur le parvis, au cimetière, ou en tout endroit propre. Le Prophète ﷺ a prié pour Suhayl ibn Bayda dans la mosquée (Muslim 973), ce qui montre que c'est permis.
 
@@ -13177,7 +13177,7 @@ Cette pratique a existé au début de l'islam, puis a été abandonnée : 'Ali i
 - **Coran :** sourate At-Tawba, verset 84.
 - **Hadiths :** Al-Bukhari n°1245, 1278, 1315, 1325, 1331, 1335, 2289 ; Muslim n°831, 938, 944, 945, 948, 951, 962, 963, 964, 973 ; Abu Dawud n°3166, 3199, 3201, 3221 ; at-Tirmidhi n°1024, 1028, 2307 ; Ibn Majah n°1497, 1498, 1503 ; an-Nasa'i n°1824. Numérotation de sunnah.com.
 - **Ouvrages :** an-Nawawi, *Al-Majmu' Sharh al-Muhadhdhab* et *Riyad as-Salihin* (Livre des funérailles) ; Ibn Qudama, *Al-Mughni* ; al-Albani, *Ahkam al-Jana'iz wa Bid'ihā* ; Ibn Hajar, *Fath al-Bari* (Livre des funérailles).
-- **À lire aussi :** [*Les carrés musulmans en France*](/conseils/carres-musulmans-droit-funeraire-france) ; [Invocations de la prière funéraire (Hisn al-Muslim)](/hisn/55).
+- **À lire aussi :** [*Les carrés musulmans en France*](/articles/carres-musulmans-droit-funeraire-france) ; [Invocations de la prière funéraire (Hisn al-Muslim)](/hisn/55).
 `
     }
 ];
